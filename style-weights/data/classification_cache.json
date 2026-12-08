@@ -2729,6 +2729,13 @@
   "sector": "Financials",
   "sub": "Investment Banking & Brokerage"
  },
+ "RKT": {
+  "group": "Financial Services",
+  "industry": "Financial Services",
+  "name": "Rocket Companies",
+  "sector": "Financials",
+  "sub": "Commercial & Residential Mortgage Finance"
+ },
  "RL": {
   "group": "Consumer Durables & Apparel",
   "industry": "Textiles, Apparel & Luxury Goods",
@@ -2847,6 +2854,13 @@
   "name": "Supermicro",
   "sector": "Information Technology",
   "sub": "Technology Hardware, Storage & Peripherals"
+ },
+ "SN": {
+  "group": "Consumer Durables & Apparel",
+  "industry": "Household Durables",
+  "name": "SharkNinja",
+  "sector": "Consumer Discretionary",
+  "sub": "Household Appliances"
  },
  "SNA": {
   "group": "Capital Goods",
