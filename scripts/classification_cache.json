@@ -1,0 +1,3501 @@
+{
+"cls": {
+"A": {
+"gics_sector": "Health Care",
+"gics_sub": "Life Sciences Tools & Services",
+"name": "Agilent Technologies"
+},
+"AAPL": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "Apple Inc."
+},
+"ABBV": {
+"gics_sector": "Health Care",
+"gics_sub": "Biotechnology",
+"name": "AbbVie"
+},
+"ABNB": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Hotels, Resorts & Cruise Lines",
+"name": "Airbnb"
+},
+"ABT": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Abbott Laboratories"
+},
+"ACGL": {
+"gics_sector": "Financials",
+"gics_sub": "Property & Casualty Insurance",
+"name": "Arch Capital Group"
+},
+"ACN": {
+"gics_sector": "Information Technology",
+"gics_sub": "IT Consulting & Other Services",
+"name": "Accenture"
+},
+"ADBE": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Adobe Inc."
+},
+"ADI": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Analog Devices"
+},
+"ADM": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Agricultural Products & Services",
+"name": "Archer Daniels Midland"
+},
+"ADP": {
+"gics_sector": "Industrials",
+"gics_sub": "Human Resource & Employment Services",
+"name": "Automatic Data Processing"
+},
+"ADSK": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Autodesk"
+},
+"AEE": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "Ameren"
+},
+"AEP": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "American Electric Power"
+},
+"AFL": {
+"gics_sector": "Financials",
+"gics_sub": "Life & Health Insurance",
+"name": "Aflac"
+},
+"AIG": {
+"gics_sector": "Financials",
+"gics_sub": "Multi-line Insurance",
+"name": "American International Group"
+},
+"AIZ": {
+"gics_sector": "Financials",
+"gics_sub": "Multi-line Insurance",
+"name": "Assurant"
+},
+"AJG": {
+"gics_sector": "Financials",
+"gics_sub": "Insurance Brokers",
+"name": "Arthur J. Gallagher & Co."
+},
+"AKAM": {
+"gics_sector": "Information Technology",
+"gics_sub": "Internet Services & Infrastructure",
+"name": "Akamai Technologies"
+},
+"ALB": {
+"gics_sector": "Materials",
+"gics_sub": "Specialty Chemicals",
+"name": "Albemarle Corporation"
+},
+"ALGN": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Supplies",
+"name": "Align Technology"
+},
+"ALL": {
+"gics_sector": "Financials",
+"gics_sub": "Property & Casualty Insurance",
+"name": "Allstate"
+},
+"ALLE": {
+"gics_sector": "Industrials",
+"gics_sub": "Building Products",
+"name": "Allegion"
+},
+"AMAT": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductor Materials & Equipment",
+"name": "Applied Materials"
+},
+"AMCR": {
+"gics_sector": "Materials",
+"gics_sub": "Paper & Plastic Packaging Products & Materials",
+"name": "Amcor"
+},
+"AMD": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Advanced Micro Devices"
+},
+"AME": {
+"gics_sector": "Industrials",
+"gics_sub": "Electrical Components & Equipment",
+"name": "Ametek"
+},
+"AMGN": {
+"gics_sector": "Health Care",
+"gics_sub": "Biotechnology",
+"name": "Amgen"
+},
+"AMP": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "Ameriprise Financial"
+},
+"AMT": {
+"gics_sector": "Real Estate",
+"gics_sub": "Telecom Tower REITs",
+"name": "American Tower"
+},
+"AMZN": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Broadline Retail",
+"name": "Amazon"
+},
+"ANET": {
+"gics_sector": "Information Technology",
+"gics_sub": "Communications Equipment",
+"name": "Arista Networks"
+},
+"AON": {
+"gics_sector": "Financials",
+"gics_sub": "Insurance Brokers",
+"name": "Aon plc"
+},
+"AOS": {
+"gics_sector": "Industrials",
+"gics_sub": "Building Products",
+"name": "A. O. Smith"
+},
+"APA": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Exploration & Production",
+"name": "APA Corporation"
+},
+"APD": {
+"gics_sector": "Materials",
+"gics_sub": "Industrial Gases",
+"name": "Air Products"
+},
+"APH": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Components",
+"name": "Amphenol"
+},
+"APO": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "Apollo Global Management"
+},
+"APP": {
+"gics_sector": "Communication Services",
+"gics_sub": "Advertising",
+"name": "AppLovin"
+},
+"APTV": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Automotive Parts & Equipment",
+"name": "Aptiv"
+},
+"ARE": {
+"gics_sector": "Real Estate",
+"gics_sub": "Office REITs",
+"name": "Alexandria Real Estate Equities"
+},
+"ARES": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "Ares Management"
+},
+"ATO": {
+"gics_sector": "Utilities",
+"gics_sub": "Gas Utilities",
+"name": "Atmos Energy"
+},
+"AVGO": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Broadcom"
+},
+"AVY": {
+"gics_sector": "Materials",
+"gics_sub": "Paper & Plastic Packaging Products & Materials",
+"name": "Avery Dennison"
+},
+"AWK": {
+"gics_sector": "Utilities",
+"gics_sub": "Water Utilities",
+"name": "American Water Works"
+},
+"AXON": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "Axon Enterprise"
+},
+"AXP": {
+"gics_sector": "Financials",
+"gics_sub": "Consumer Finance",
+"name": "American Express"
+},
+"AZO": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Automotive Retail",
+"name": "AutoZone"
+},
+"BA": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "Boeing"
+},
+"BAC": {
+"gics_sector": "Financials",
+"gics_sub": "Diversified Banks",
+"name": "Bank of America"
+},
+"BALL": {
+"gics_sector": "Materials",
+"gics_sub": "Metal, Glass & Plastic Containers",
+"name": "Ball Corporation"
+},
+"BAX": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Baxter International"
+},
+"BBY": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Computer & Electronics Retail",
+"name": "Best Buy"
+},
+"BDX": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Becton Dickinson"
+},
+"BE": {
+"gics_sector": "Industrials",
+"gics_sub": "Electrical Components & Equipment",
+"name": "Bloom Energy"
+},
+"BEN": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "Franklin Resources"
+},
+"BF.B": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Distillers & Vintners",
+"name": "Brown\u2013Forman"
+},
+"BG": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Agricultural Products & Services",
+"name": "Bunge Global"
+},
+"BIIB": {
+"gics_sector": "Health Care",
+"gics_sub": "Biotechnology",
+"name": "Biogen"
+},
+"BKNG": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Hotels, Resorts & Cruise Lines",
+"name": "Booking Holdings"
+},
+"BKR": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Equipment & Services",
+"name": "Baker Hughes"
+},
+"BLK": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "BlackRock"
+},
+"BMY": {
+"gics_sector": "Health Care",
+"gics_sub": "Pharmaceuticals",
+"name": "Bristol Myers Squibb"
+},
+"BNY": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "BNY Mellon"
+},
+"BR": {
+"gics_sector": "Industrials",
+"gics_sub": "Data Processing & Outsourced Services",
+"name": "Broadridge Financial Solutions"
+},
+"BRK.B": {
+"gics_sector": "Financials",
+"gics_sub": "Multi-Sector Holdings",
+"name": "Berkshire Hathaway"
+},
+"BRO": {
+"gics_sector": "Financials",
+"gics_sub": "Insurance Brokers",
+"name": "Brown & Brown"
+},
+"BSX": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Boston Scientific"
+},
+"BX": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "Blackstone Inc."
+},
+"BXP": {
+"gics_sector": "Real Estate",
+"gics_sub": "Office REITs",
+"name": "BXP, Inc."
+},
+"C": {
+"gics_sector": "Financials",
+"gics_sub": "Diversified Banks",
+"name": "Citigroup"
+},
+"CAH": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Distributors",
+"name": "Cardinal Health"
+},
+"CARR": {
+"gics_sector": "Industrials",
+"gics_sub": "Building Products",
+"name": "Carrier Global"
+},
+"CASY": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Food Retail",
+"name": "Casey's"
+},
+"CAT": {
+"gics_sector": "Industrials",
+"gics_sub": "Construction Machinery & Heavy Transportation Equipment",
+"name": "Caterpillar Inc."
+},
+"CB": {
+"gics_sector": "Financials",
+"gics_sub": "Property & Casualty Insurance",
+"name": "Chubb Limited"
+},
+"CBOE": {
+"gics_sector": "Financials",
+"gics_sub": "Financial Exchanges & Data",
+"name": "Cboe Global Markets"
+},
+"CBRE": {
+"gics_sector": "Real Estate",
+"gics_sub": "Real Estate Services",
+"name": "CBRE Group"
+},
+"CCI": {
+"gics_sector": "Real Estate",
+"gics_sub": "Telecom Tower REITs",
+"name": "Crown Castle"
+},
+"CCL": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Hotels, Resorts & Cruise Lines",
+"name": "Carnival Corporation"
+},
+"CDNS": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Cadence Design Systems"
+},
+"CDW": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Distributors",
+"name": "CDW Corporation"
+},
+"CEG": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Constellation Energy"
+},
+"CF": {
+"gics_sector": "Materials",
+"gics_sub": "Fertilizers & Agricultural Chemicals",
+"name": "CF Industries"
+},
+"CFG": {
+"gics_sector": "Financials",
+"gics_sub": "Regional Banks",
+"name": "Citizens Financial Group"
+},
+"CHD": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Household Products",
+"name": "Church & Dwight"
+},
+"CHRW": {
+"gics_sector": "Industrials",
+"gics_sub": "Air Freight & Logistics",
+"name": "C.H. Robinson"
+},
+"CHTR": {
+"gics_sector": "Communication Services",
+"gics_sub": "Cable & Satellite",
+"name": "Charter Communications"
+},
+"CI": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Services",
+"name": "Cigna"
+},
+"CIEN": {
+"gics_sector": "Information Technology",
+"gics_sub": "Communications Equipment",
+"name": "Ciena"
+},
+"CINF": {
+"gics_sector": "Financials",
+"gics_sub": "Property & Casualty Insurance",
+"name": "Cincinnati Financial"
+},
+"CL": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Household Products",
+"name": "Colgate-Palmolive"
+},
+"CLX": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Household Products",
+"name": "Clorox"
+},
+"CMCSA": {
+"gics_sector": "Communication Services",
+"gics_sub": "Cable & Satellite",
+"name": "Comcast"
+},
+"CME": {
+"gics_sector": "Financials",
+"gics_sub": "Financial Exchanges & Data",
+"name": "CME Group"
+},
+"CMG": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Restaurants",
+"name": "Chipotle Mexican Grill"
+},
+"CMI": {
+"gics_sector": "Industrials",
+"gics_sub": "Construction Machinery & Heavy Transportation Equipment",
+"name": "Cummins"
+},
+"CMS": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "CMS Energy"
+},
+"CNC": {
+"gics_sector": "Health Care",
+"gics_sub": "Managed Health Care",
+"name": "Centene Corporation"
+},
+"CNP": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "CenterPoint Energy"
+},
+"COF": {
+"gics_sector": "Financials",
+"gics_sub": "Consumer Finance",
+"name": "Capital One"
+},
+"COHR": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Components",
+"name": "Coherent Corp."
+},
+"COIN": {
+"gics_sector": "Financials",
+"gics_sub": "Financial Exchanges & Data",
+"name": "Coinbase"
+},
+"COO": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Supplies",
+"name": "Cooper Companies (The)"
+},
+"COP": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Exploration & Production",
+"name": "ConocoPhillips"
+},
+"COR": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Distributors",
+"name": "Cencora"
+},
+"COST": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Consumer Staples Merchandise Retail",
+"name": "Costco"
+},
+"CPAY": {
+"gics_sector": "Financials",
+"gics_sub": "Transaction & Payment Processing Services",
+"name": "Corpay"
+},
+"CPRT": {
+"gics_sector": "Industrials",
+"gics_sub": "Diversified Support Services",
+"name": "Copart"
+},
+"CPT": {
+"gics_sector": "Real Estate",
+"gics_sub": "Multi-Family Residential REITs",
+"name": "Camden Property Trust"
+},
+"CRH": {
+"gics_sector": "Materials",
+"gics_sub": "Construction Materials",
+"name": "CRH plc"
+},
+"CRL": {
+"gics_sector": "Health Care",
+"gics_sub": "Life Sciences Tools & Services",
+"name": "Charles River Laboratories"
+},
+"CRM": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Salesforce"
+},
+"CRWD": {
+"gics_sector": "Information Technology",
+"gics_sub": "Systems Software",
+"name": "CrowdStrike"
+},
+"CSCO": {
+"gics_sector": "Information Technology",
+"gics_sub": "Communications Equipment",
+"name": "Cisco"
+},
+"CSGP": {
+"gics_sector": "Real Estate",
+"gics_sub": "Real Estate Services",
+"name": "CoStar Group"
+},
+"CSX": {
+"gics_sector": "Industrials",
+"gics_sub": "Rail Transportation",
+"name": "CSX Corporation"
+},
+"CTAS": {
+"gics_sector": "Industrials",
+"gics_sub": "Diversified Support Services",
+"name": "Cintas"
+},
+"CTSH": {
+"gics_sector": "Information Technology",
+"gics_sub": "IT Consulting & Other Services",
+"name": "Cognizant"
+},
+"CVNA": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Automotive Retail",
+"name": "Carvana"
+},
+"CVS": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Services",
+"name": "CVS Health"
+},
+"CVX": {
+"gics_sector": "Energy",
+"gics_sub": "Integrated Oil & Gas",
+"name": "Chevron Corporation"
+},
+"D": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "Dominion Energy"
+},
+"DAL": {
+"gics_sector": "Industrials",
+"gics_sub": "Passenger Airlines",
+"name": "Delta Air Lines"
+},
+"DASH": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Specialized Consumer Services",
+"name": "DoorDash"
+},
+"DD": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Conglomerates",
+"name": "DuPont"
+},
+"DDOG": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Datadog"
+},
+"DE": {
+"gics_sector": "Industrials",
+"gics_sub": "Agricultural & Farm Machinery",
+"name": "Deere & Company"
+},
+"DECK": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Footwear",
+"name": "Deckers Brands"
+},
+"DELL": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "Dell Technologies"
+},
+"DG": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Consumer Staples Merchandise Retail",
+"name": "Dollar General"
+},
+"DGX": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Services",
+"name": "Quest Diagnostics"
+},
+"DHI": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Homebuilding",
+"name": "D. R. Horton"
+},
+"DHR": {
+"gics_sector": "Health Care",
+"gics_sub": "Life Sciences Tools & Services",
+"name": "Danaher Corporation"
+},
+"DIS": {
+"gics_sector": "Communication Services",
+"gics_sub": "Movies & Entertainment",
+"name": "Walt Disney Company (The)"
+},
+"DLR": {
+"gics_sector": "Real Estate",
+"gics_sub": "Data Center REITs",
+"name": "Digital Realty"
+},
+"DLTR": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Consumer Staples Merchandise Retail",
+"name": "Dollar Tree"
+},
+"DOC": {
+"gics_sector": "Real Estate",
+"gics_sub": "Health Care REITs",
+"name": "Healthpeak Properties"
+},
+"DOV": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Dover Corporation"
+},
+"DOW": {
+"gics_sector": "Materials",
+"gics_sub": "Commodity Chemicals",
+"name": "Dow Inc."
+},
+"DPZ": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Restaurants",
+"name": "Domino's"
+},
+"DRI": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Restaurants",
+"name": "Darden Restaurants"
+},
+"DTE": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "DTE Energy"
+},
+"DUK": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Duke Energy"
+},
+"DVA": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Services",
+"name": "DaVita"
+},
+"DVN": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Exploration & Production",
+"name": "Devon Energy"
+},
+"DXCM": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Dexcom"
+},
+"EBAY": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Broadline Retail",
+"name": "eBay Inc."
+},
+"ECHO": {
+"gics_sector": "Communication Services",
+"gics_sub": "Wireless Telecommunication Services",
+"name": "EchoStar"
+},
+"ECL": {
+"gics_sector": "Materials",
+"gics_sub": "Specialty Chemicals",
+"name": "Ecolab"
+},
+"ED": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "Consolidated Edison"
+},
+"EFX": {
+"gics_sector": "Industrials",
+"gics_sub": "Research & Consulting Services",
+"name": "Equifax"
+},
+"EG": {
+"gics_sector": "Financials",
+"gics_sub": "Reinsurance",
+"name": "Everest Group"
+},
+"EIX": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Edison International"
+},
+"EL": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Personal Care Products",
+"name": "Est\u00e9e Lauder Companies (The)"
+},
+"ELV": {
+"gics_sector": "Health Care",
+"gics_sub": "Managed Health Care",
+"name": "Elevance Health"
+},
+"EME": {
+"gics_sector": "Industrials",
+"gics_sub": "Construction & Engineering",
+"name": "Emcor"
+},
+"EMR": {
+"gics_sector": "Industrials",
+"gics_sub": "Electrical Components & Equipment",
+"name": "Emerson Electric"
+},
+"EOG": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Exploration & Production",
+"name": "EOG Resources"
+},
+"EQIX": {
+"gics_sector": "Real Estate",
+"gics_sub": "Data Center REITs",
+"name": "Equinix"
+},
+"EQT": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Exploration & Production",
+"name": "EQT Corporation"
+},
+"ERIE": {
+"gics_sector": "Financials",
+"gics_sub": "Insurance Brokers",
+"name": "Erie Indemnity"
+},
+"ES": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Eversource Energy"
+},
+"ESS": {
+"gics_sector": "Real Estate",
+"gics_sub": "Multi-Family Residential REITs",
+"name": "Essex Property Trust"
+},
+"ETN": {
+"gics_sector": "Industrials",
+"gics_sub": "Electrical Components & Equipment",
+"name": "Eaton Corporation"
+},
+"ETR": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Entergy"
+},
+"EVRG": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Evergy"
+},
+"EW": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Edwards Lifesciences"
+},
+"EXC": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Exelon"
+},
+"EXE": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Exploration & Production",
+"name": "Expand Energy"
+},
+"EXPD": {
+"gics_sector": "Industrials",
+"gics_sub": "Air Freight & Logistics",
+"name": "Expeditors International"
+},
+"EXPE": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Hotels, Resorts & Cruise Lines",
+"name": "Expedia Group"
+},
+"EXR": {
+"gics_sector": "Real Estate",
+"gics_sub": "Self-Storage REITs",
+"name": "Extra Space Storage"
+},
+"F": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Automobile Manufacturers",
+"name": "Ford Motor Company"
+},
+"FANG": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Exploration & Production",
+"name": "Diamondback Energy"
+},
+"FAST": {
+"gics_sector": "Industrials",
+"gics_sub": "Trading Companies & Distributors",
+"name": "Fastenal"
+},
+"FCX": {
+"gics_sector": "Materials",
+"gics_sub": "Copper",
+"name": "Freeport-McMoRan"
+},
+"FDS": {
+"gics_sector": "Financials",
+"gics_sub": "Financial Exchanges & Data",
+"name": "FactSet"
+},
+"FDX": {
+"gics_sector": "Industrials",
+"gics_sub": "Air Freight & Logistics",
+"name": "FedEx"
+},
+"FDXF": {
+"gics_sector": "Industrials",
+"gics_sub": "Cargo Ground Transportation",
+"name": "FedEx Freight"
+},
+"FE": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "FirstEnergy"
+},
+"FERG": {
+"gics_sector": "Industrials",
+"gics_sub": "Trading Companies & Distributors",
+"name": "Ferguson Enterprises"
+},
+"FFIV": {
+"gics_sector": "Information Technology",
+"gics_sub": "Communications Equipment",
+"name": "F5, Inc."
+},
+"FICO": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Fair Isaac"
+},
+"FIS": {
+"gics_sector": "Financials",
+"gics_sub": "Transaction & Payment Processing Services",
+"name": "Fidelity National Information Services"
+},
+"FISV": {
+"gics_sector": "Financials",
+"gics_sub": "Transaction & Payment Processing Services",
+"name": "Fiserv"
+},
+"FITB": {
+"gics_sector": "Financials",
+"gics_sub": "Regional Banks",
+"name": "Fifth Third Bancorp"
+},
+"FIX": {
+"gics_sector": "Industrials",
+"gics_sub": "Construction & Engineering",
+"name": "Comfort Systems USA"
+},
+"FLEX": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Manufacturing Services",
+"name": "Flex Ltd."
+},
+"FOX": {
+"gics_sector": "Communication Services",
+"gics_sub": "Broadcasting",
+"name": "Fox Corporation (Class B)"
+},
+"FOXA": {
+"gics_sector": "Communication Services",
+"gics_sub": "Broadcasting",
+"name": "Fox Corporation (Class A)"
+},
+"FRT": {
+"gics_sector": "Real Estate",
+"gics_sub": "Retail REITs",
+"name": "Federal Realty Investment Trust"
+},
+"FSLR": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "First Solar"
+},
+"FTNT": {
+"gics_sector": "Information Technology",
+"gics_sub": "Systems Software",
+"name": "Fortinet"
+},
+"FTV": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Fortive"
+},
+"GD": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "General Dynamics"
+},
+"GDDY": {
+"gics_sector": "Information Technology",
+"gics_sub": "Internet Services & Infrastructure",
+"name": "GoDaddy"
+},
+"GE": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "GE Aerospace"
+},
+"GEHC": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "GE HealthCare"
+},
+"GEN": {
+"gics_sector": "Information Technology",
+"gics_sub": "Systems Software",
+"name": "Gen Digital"
+},
+"GEV": {
+"gics_sector": "Industrials",
+"gics_sub": "Heavy Electrical Equipment",
+"name": "GE Vernova"
+},
+"GILD": {
+"gics_sector": "Health Care",
+"gics_sub": "Biotechnology",
+"name": "Gilead Sciences"
+},
+"GIS": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Packaged Foods & Meats",
+"name": "General Mills"
+},
+"GL": {
+"gics_sector": "Financials",
+"gics_sub": "Life & Health Insurance",
+"name": "Globe Life"
+},
+"GLW": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Components",
+"name": "Corning Inc."
+},
+"GM": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Automobile Manufacturers",
+"name": "General Motors"
+},
+"GNRC": {
+"gics_sector": "Industrials",
+"gics_sub": "Heavy Electrical Equipment",
+"name": "Generac"
+},
+"GOOG": {
+"gics_sector": "Communication Services",
+"gics_sub": "Interactive Media & Services",
+"name": "Alphabet Inc. (Class C)"
+},
+"GOOGL": {
+"gics_sector": "Communication Services",
+"gics_sub": "Interactive Media & Services",
+"name": "Alphabet Inc. (Class A)"
+},
+"GPC": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Distributors",
+"name": "Genuine Parts Company"
+},
+"GPN": {
+"gics_sector": "Financials",
+"gics_sub": "Transaction & Payment Processing Services",
+"name": "Global Payments"
+},
+"GRMN": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Consumer Electronics",
+"name": "Garmin"
+},
+"GS": {
+"gics_sector": "Financials",
+"gics_sub": "Investment Banking & Brokerage",
+"name": "Goldman Sachs"
+},
+"GWW": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "W. W. Grainger"
+},
+"HAL": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Equipment & Services",
+"name": "Halliburton"
+},
+"HAS": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Leisure Products",
+"name": "Hasbro"
+},
+"HBAN": {
+"gics_sector": "Financials",
+"gics_sub": "Regional Banks",
+"name": "Huntington Bancshares"
+},
+"HCA": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Facilities",
+"name": "HCA Healthcare"
+},
+"HD": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Home Improvement Retail",
+"name": "Home Depot (The)"
+},
+"HIG": {
+"gics_sector": "Financials",
+"gics_sub": "Property & Casualty Insurance",
+"name": "Hartford (The)"
+},
+"HII": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "Huntington Ingalls Industries"
+},
+"HLT": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Hotels, Resorts & Cruise Lines",
+"name": "Hilton Worldwide"
+},
+"HON": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Conglomerates",
+"name": "Honeywell Technologies"
+},
+"HONA": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "Honeywell Aerospace"
+},
+"HOOD": {
+"gics_sector": "Financials",
+"gics_sub": "Investment Banking & Brokerage",
+"name": "Robinhood Markets"
+},
+"HPE": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "Hewlett Packard Enterprise"
+},
+"HPQ": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "HP Inc."
+},
+"HRL": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Packaged Foods & Meats",
+"name": "Hormel Foods"
+},
+"HSIC": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Distributors",
+"name": "Henry Schein"
+},
+"HST": {
+"gics_sector": "Real Estate",
+"gics_sub": "Hotel & Resort REITs",
+"name": "Host Hotels & Resorts"
+},
+"HSY": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Packaged Foods & Meats",
+"name": "Hershey Company (The)"
+},
+"HUBB": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Hubbell Incorporated"
+},
+"HUM": {
+"gics_sector": "Health Care",
+"gics_sub": "Managed Health Care",
+"name": "Humana"
+},
+"HWM": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "Howmet Aerospace"
+},
+"IBKR": {
+"gics_sector": "Financials",
+"gics_sub": "Investment Banking & Brokerage",
+"name": "Interactive Brokers"
+},
+"IBM": {
+"gics_sector": "Information Technology",
+"gics_sub": "IT Consulting & Other Services",
+"name": "IBM"
+},
+"ICE": {
+"gics_sector": "Financials",
+"gics_sub": "Financial Exchanges & Data",
+"name": "Intercontinental Exchange"
+},
+"IDXX": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Idexx Laboratories"
+},
+"IEX": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "IDEX Corporation"
+},
+"IFF": {
+"gics_sector": "Materials",
+"gics_sub": "Specialty Chemicals",
+"name": "International Flavors & Fragrances"
+},
+"ILMN": {
+"gics_sector": "Health Care",
+"gics_sub": "Life Sciences Tools & Services",
+"name": "Illumina, Inc."
+},
+"INCY": {
+"gics_sector": "Health Care",
+"gics_sub": "Biotechnology",
+"name": "Incyte"
+},
+"INTC": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Intel"
+},
+"INTU": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Intuit"
+},
+"INVH": {
+"gics_sector": "Real Estate",
+"gics_sub": "Single-Family Residential REITs",
+"name": "Invitation Homes"
+},
+"IP": {
+"gics_sector": "Materials",
+"gics_sub": "Paper & Plastic Packaging Products & Materials",
+"name": "International Paper"
+},
+"IQV": {
+"gics_sector": "Health Care",
+"gics_sub": "Life Sciences Tools & Services",
+"name": "IQVIA"
+},
+"IR": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Ingersoll Rand"
+},
+"IRM": {
+"gics_sector": "Real Estate",
+"gics_sub": "Other Specialized REITs",
+"name": "Iron Mountain"
+},
+"ISRG": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Intuitive Surgical"
+},
+"IT": {
+"gics_sector": "Information Technology",
+"gics_sub": "IT Consulting & Other Services",
+"name": "Gartner"
+},
+"ITW": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Illinois Tool Works"
+},
+"IVZ": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "Invesco"
+},
+"J": {
+"gics_sector": "Industrials",
+"gics_sub": "Construction & Engineering",
+"name": "Jacobs Solutions"
+},
+"JBHT": {
+"gics_sector": "Industrials",
+"gics_sub": "Cargo Ground Transportation",
+"name": "J.B. Hunt"
+},
+"JBL": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Manufacturing Services",
+"name": "Jabil"
+},
+"JCI": {
+"gics_sector": "Industrials",
+"gics_sub": "Building Products",
+"name": "Johnson Controls"
+},
+"JKHY": {
+"gics_sector": "Financials",
+"gics_sub": "Transaction & Payment Processing Services",
+"name": "Jack Henry & Associates"
+},
+"JNJ": {
+"gics_sector": "Health Care",
+"gics_sub": "Pharmaceuticals",
+"name": "Johnson & Johnson"
+},
+"JPM": {
+"gics_sector": "Financials",
+"gics_sub": "Diversified Banks",
+"name": "JPMorgan Chase"
+},
+"KDP": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Soft Drinks & Non-alcoholic Beverages",
+"name": "Keurig Dr Pepper"
+},
+"KEY": {
+"gics_sector": "Financials",
+"gics_sub": "Regional Banks",
+"name": "KeyCorp"
+},
+"KEYS": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Equipment & Instruments",
+"name": "Keysight Technologies"
+},
+"KHC": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Packaged Foods & Meats",
+"name": "Kraft Heinz"
+},
+"KIM": {
+"gics_sector": "Real Estate",
+"gics_sub": "Retail REITs",
+"name": "Kimco Realty"
+},
+"KKR": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "KKR & Co."
+},
+"KLAC": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductor Materials & Equipment",
+"name": "KLA Corporation"
+},
+"KMB": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Household Products",
+"name": "Kimberly-Clark"
+},
+"KMI": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Storage & Transportation",
+"name": "Kinder Morgan"
+},
+"KO": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Soft Drinks & Non-alcoholic Beverages",
+"name": "Coca-Cola Company (The)"
+},
+"KR": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Food Retail",
+"name": "Kroger"
+},
+"L": {
+"gics_sector": "Financials",
+"gics_sub": "Multi-line Insurance",
+"name": "Loews Corporation"
+},
+"LDOS": {
+"gics_sector": "Industrials",
+"gics_sub": "Diversified Support Services",
+"name": "Leidos"
+},
+"LEN": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Homebuilding",
+"name": "Lennar"
+},
+"LH": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Services",
+"name": "Labcorp"
+},
+"LHX": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "L3Harris"
+},
+"LII": {
+"gics_sector": "Industrials",
+"gics_sub": "Building Products",
+"name": "Lennox International"
+},
+"LIN": {
+"gics_sector": "Materials",
+"gics_sub": "Industrial Gases",
+"name": "Linde plc"
+},
+"LITE": {
+"gics_sector": "Information Technology",
+"gics_sub": "Communications Equipment",
+"name": "Lumentum"
+},
+"LLY": {
+"gics_sector": "Health Care",
+"gics_sub": "Pharmaceuticals",
+"name": "Lilly (Eli)"
+},
+"LMT": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "Lockheed Martin"
+},
+"LNT": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Alliant Energy"
+},
+"LOW": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Home Improvement Retail",
+"name": "Lowe's"
+},
+"LRCX": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductor Materials & Equipment",
+"name": "Lam Research"
+},
+"LULU": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Apparel, Accessories & Luxury Goods",
+"name": "Lululemon Athletica"
+},
+"LUV": {
+"gics_sector": "Industrials",
+"gics_sub": "Passenger Airlines",
+"name": "Southwest Airlines"
+},
+"LVS": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Casinos & Gaming",
+"name": "Las Vegas Sands"
+},
+"LYB": {
+"gics_sector": "Materials",
+"gics_sub": "Specialty Chemicals",
+"name": "LyondellBasell"
+},
+"LYV": {
+"gics_sector": "Communication Services",
+"gics_sub": "Movies & Entertainment",
+"name": "Live Nation Entertainment"
+},
+"MA": {
+"gics_sector": "Financials",
+"gics_sub": "Transaction & Payment Processing Services",
+"name": "Mastercard"
+},
+"MAA": {
+"gics_sector": "Real Estate",
+"gics_sub": "Multi-Family Residential REITs",
+"name": "Mid-America Apartment Communities"
+},
+"MAR": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Hotels, Resorts & Cruise Lines",
+"name": "Marriott International"
+},
+"MAS": {
+"gics_sector": "Industrials",
+"gics_sub": "Building Products",
+"name": "Masco"
+},
+"MCD": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Restaurants",
+"name": "McDonald's"
+},
+"MCHP": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Microchip Technology"
+},
+"MCK": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Distributors",
+"name": "McKesson"
+},
+"MCO": {
+"gics_sector": "Financials",
+"gics_sub": "Financial Exchanges & Data",
+"name": "Moody's Corporation"
+},
+"MDLZ": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Packaged Foods & Meats",
+"name": "Mondelez International"
+},
+"MDT": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Medtronic"
+},
+"MET": {
+"gics_sector": "Financials",
+"gics_sub": "Life & Health Insurance",
+"name": "MetLife"
+},
+"META": {
+"gics_sector": "Communication Services",
+"gics_sub": "Interactive Media & Services",
+"name": "Meta Platforms"
+},
+"MGM": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Casinos & Gaming",
+"name": "MGM Resorts"
+},
+"MKC": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Packaged Foods & Meats",
+"name": "McCormick & Company"
+},
+"MLM": {
+"gics_sector": "Materials",
+"gics_sub": "Construction Materials",
+"name": "Martin Marietta Materials"
+},
+"MMM": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Conglomerates",
+"name": "3M"
+},
+"MNST": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Soft Drinks & Non-alcoholic Beverages",
+"name": "Monster Beverage"
+},
+"MO": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Tobacco",
+"name": "Altria"
+},
+"MOS": {
+"gics_sector": "Materials",
+"gics_sub": "Fertilizers & Agricultural Chemicals",
+"name": "Mosaic Company (The)"
+},
+"MPC": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Refining & Marketing",
+"name": "Marathon Petroleum"
+},
+"MPWR": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Monolithic Power Systems"
+},
+"MRK": {
+"gics_sector": "Health Care",
+"gics_sub": "Pharmaceuticals",
+"name": "Merck & Co."
+},
+"MRNA": {
+"gics_sector": "Health Care",
+"gics_sub": "Biotechnology",
+"name": "Moderna"
+},
+"MRSH": {
+"gics_sector": "Financials",
+"gics_sub": "Insurance Brokers",
+"name": "Marsh McLennan"
+},
+"MRVL": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Marvell Technology"
+},
+"MS": {
+"gics_sector": "Financials",
+"gics_sub": "Investment Banking & Brokerage",
+"name": "Morgan Stanley"
+},
+"MSCI": {
+"gics_sector": "Financials",
+"gics_sub": "Financial Exchanges & Data",
+"name": "MSCI"
+},
+"MSFT": {
+"gics_sector": "Information Technology",
+"gics_sub": "Systems Software",
+"name": "Microsoft"
+},
+"MSI": {
+"gics_sector": "Information Technology",
+"gics_sub": "Communications Equipment",
+"name": "Motorola Solutions"
+},
+"MTB": {
+"gics_sector": "Financials",
+"gics_sub": "Regional Banks",
+"name": "M&T Bank"
+},
+"MTD": {
+"gics_sector": "Health Care",
+"gics_sub": "Life Sciences Tools & Services",
+"name": "Mettler Toledo"
+},
+"MU": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Micron Technology"
+},
+"NCLH": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Hotels, Resorts & Cruise Lines",
+"name": "Norwegian Cruise Line Holdings"
+},
+"NDAQ": {
+"gics_sector": "Financials",
+"gics_sub": "Financial Exchanges & Data",
+"name": "Nasdaq, Inc."
+},
+"NDSN": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Nordson Corporation"
+},
+"NEE": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "NextEra Energy"
+},
+"NEM": {
+"gics_sector": "Materials",
+"gics_sub": "Gold",
+"name": "Newmont"
+},
+"NFLX": {
+"gics_sector": "Communication Services",
+"gics_sub": "Movies & Entertainment",
+"name": "Netflix"
+},
+"NI": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "NiSource"
+},
+"NKE": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Apparel, Accessories & Luxury Goods",
+"name": "Nike, Inc."
+},
+"NOC": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "Northrop Grumman"
+},
+"NOW": {
+"gics_sector": "Information Technology",
+"gics_sub": "Systems Software",
+"name": "ServiceNow"
+},
+"NRG": {
+"gics_sector": "Utilities",
+"gics_sub": "Independent Power Producers & Energy Traders",
+"name": "NRG Energy"
+},
+"NSC": {
+"gics_sector": "Industrials",
+"gics_sub": "Rail Transportation",
+"name": "Norfolk Southern"
+},
+"NTAP": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "NetApp"
+},
+"NTRS": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "Northern Trust"
+},
+"NUE": {
+"gics_sector": "Materials",
+"gics_sub": "Steel",
+"name": "Nucor"
+},
+"NVDA": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Nvidia"
+},
+"NVR": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Homebuilding",
+"name": "NVR, Inc."
+},
+"NWS": {
+"gics_sector": "Communication Services",
+"gics_sub": "Publishing",
+"name": "News Corp (Class B)"
+},
+"NWSA": {
+"gics_sector": "Communication Services",
+"gics_sub": "Publishing",
+"name": "News Corp (Class A)"
+},
+"NXPI": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "NXP Semiconductors"
+},
+"O": {
+"gics_sector": "Real Estate",
+"gics_sub": "Retail REITs",
+"name": "Realty Income"
+},
+"ODFL": {
+"gics_sector": "Industrials",
+"gics_sub": "Cargo Ground Transportation",
+"name": "Old Dominion"
+},
+"OKE": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Storage & Transportation",
+"name": "Oneok"
+},
+"OKTA": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Okta, Inc."
+},
+"OMC": {
+"gics_sector": "Communication Services",
+"gics_sub": "Advertising",
+"name": "Omnicom Group"
+},
+"ON": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "ON Semiconductor"
+},
+"ORCL": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Oracle Corporation"
+},
+"ORLY": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Automotive Retail",
+"name": "O'Reilly Automotive"
+},
+"OTIS": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Otis Worldwide"
+},
+"OXY": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Exploration & Production",
+"name": "Occidental Petroleum"
+},
+"P": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "Everpure"
+},
+"PANW": {
+"gics_sector": "Information Technology",
+"gics_sub": "Systems Software",
+"name": "Palo Alto Networks"
+},
+"PAYX": {
+"gics_sector": "Industrials",
+"gics_sub": "Human Resource & Employment Services",
+"name": "Paychex"
+},
+"PCAR": {
+"gics_sector": "Industrials",
+"gics_sub": "Construction Machinery & Heavy Transportation Equipment",
+"name": "Paccar"
+},
+"PCG": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "PG&E Corporation"
+},
+"PEG": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Public Service Enterprise Group"
+},
+"PEP": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Soft Drinks & Non-alcoholic Beverages",
+"name": "PepsiCo"
+},
+"PFE": {
+"gics_sector": "Health Care",
+"gics_sub": "Pharmaceuticals",
+"name": "Pfizer"
+},
+"PFG": {
+"gics_sector": "Financials",
+"gics_sub": "Life & Health Insurance",
+"name": "Principal Financial Group"
+},
+"PG": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Personal Care Products",
+"name": "Procter & Gamble"
+},
+"PGR": {
+"gics_sector": "Financials",
+"gics_sub": "Property & Casualty Insurance",
+"name": "Progressive Corporation"
+},
+"PH": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Parker Hannifin"
+},
+"PHM": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Homebuilding",
+"name": "PulteGroup"
+},
+"PKG": {
+"gics_sector": "Materials",
+"gics_sub": "Paper & Plastic Packaging Products & Materials",
+"name": "Packaging Corporation of America"
+},
+"PLD": {
+"gics_sector": "Real Estate",
+"gics_sub": "Industrial REITs",
+"name": "Prologis"
+},
+"PLTR": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Palantir Technologies"
+},
+"PM": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Tobacco",
+"name": "Philip Morris International"
+},
+"PNC": {
+"gics_sector": "Financials",
+"gics_sub": "Diversified Banks",
+"name": "PNC Financial Services"
+},
+"PNR": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Pentair"
+},
+"PNW": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "Pinnacle West Capital"
+},
+"PODD": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Insulet Corporation"
+},
+"PPG": {
+"gics_sector": "Materials",
+"gics_sub": "Specialty Chemicals",
+"name": "PPG Industries"
+},
+"PPL": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "PPL Corporation"
+},
+"PRU": {
+"gics_sector": "Financials",
+"gics_sub": "Life & Health Insurance",
+"name": "Prudential Financial"
+},
+"PSA": {
+"gics_sector": "Real Estate",
+"gics_sub": "Self-Storage REITs",
+"name": "Public Storage"
+},
+"PSX": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Refining & Marketing",
+"name": "Phillips 66"
+},
+"PTC": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "PTC Inc."
+},
+"PWR": {
+"gics_sector": "Industrials",
+"gics_sub": "Construction & Engineering",
+"name": "Quanta Services"
+},
+"PYPL": {
+"gics_sector": "Financials",
+"gics_sub": "Transaction & Payment Processing Services",
+"name": "PayPal"
+},
+"Q": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductor Materials & Equipment",
+"name": "Qnity Electronics"
+},
+"QCOM": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Qualcomm"
+},
+"RCL": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Hotels, Resorts & Cruise Lines",
+"name": "Royal Caribbean Group"
+},
+"RDDT": {
+"gics_sector": "Communication Services",
+"gics_sub": "Interactive Media & Services",
+"name": "Reddit"
+},
+"REG": {
+"gics_sector": "Real Estate",
+"gics_sub": "Retail REITs",
+"name": "Regency Centers"
+},
+"REGN": {
+"gics_sector": "Health Care",
+"gics_sub": "Biotechnology",
+"name": "Regeneron Pharmaceuticals"
+},
+"RF": {
+"gics_sector": "Financials",
+"gics_sub": "Regional Banks",
+"name": "Regions Financial Corporation"
+},
+"RJF": {
+"gics_sector": "Financials",
+"gics_sub": "Investment Banking & Brokerage",
+"name": "Raymond James Financial"
+},
+"RKT": {
+"gics_sector": "Financials",
+"gics_sub": "Commercial & Residential Mortgage Finance",
+"name": "Rocket Companies"
+},
+"RL": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Apparel, Accessories & Luxury Goods",
+"name": "Ralph Lauren Corporation"
+},
+"RMD": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "ResMed"
+},
+"ROK": {
+"gics_sector": "Industrials",
+"gics_sub": "Electrical Components & Equipment",
+"name": "Rockwell Automation"
+},
+"ROL": {
+"gics_sector": "Industrials",
+"gics_sub": "Environmental & Facilities Services",
+"name": "Rollins, Inc."
+},
+"ROP": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Equipment & Instruments",
+"name": "Roper Technologies"
+},
+"ROST": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Apparel Retail",
+"name": "Ross Stores"
+},
+"RSG": {
+"gics_sector": "Industrials",
+"gics_sub": "Environmental & Facilities Services",
+"name": "Republic Services"
+},
+"RTX": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "RTX Corporation"
+},
+"RVTY": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Revvity"
+},
+"SBAC": {
+"gics_sector": "Real Estate",
+"gics_sub": "Telecom Tower REITs",
+"name": "SBA Communications"
+},
+"SBUX": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Restaurants",
+"name": "Starbucks"
+},
+"SCHW": {
+"gics_sector": "Financials",
+"gics_sub": "Investment Banking & Brokerage",
+"name": "Charles Schwab Corporation"
+},
+"SHW": {
+"gics_sector": "Materials",
+"gics_sub": "Specialty Chemicals",
+"name": "Sherwin-Williams"
+},
+"SJM": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Packaged Foods & Meats",
+"name": "J.M. Smucker Company (The)"
+},
+"SKYD": {
+"gics_sector": "Communication Services",
+"gics_sub": "Movies & Entertainment",
+"name": "Skydance"
+},
+"SLB": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Equipment & Services",
+"name": "Schlumberger"
+},
+"SMCI": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "Supermicro"
+},
+"SN": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Household Appliances",
+"name": "SharkNinja"
+},
+"SNA": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Snap-on"
+},
+"SNDK": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "Sandisk"
+},
+"SNPS": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Synopsys"
+},
+"SO": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Southern Company"
+},
+"SOLV": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Technology",
+"name": "Solventum"
+},
+"SPG": {
+"gics_sector": "Real Estate",
+"gics_sub": "Retail REITs",
+"name": "Simon Property Group"
+},
+"SPGI": {
+"gics_sector": "Financials",
+"gics_sub": "Financial Exchanges & Data",
+"name": "S&P Global"
+},
+"SRE": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "Sempra"
+},
+"STE": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Steris"
+},
+"STLD": {
+"gics_sector": "Materials",
+"gics_sub": "Steel",
+"name": "Steel Dynamics"
+},
+"STT": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "State Street Corporation"
+},
+"STX": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "Seagate Technology"
+},
+"STZ": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Distillers & Vintners",
+"name": "Constellation Brands"
+},
+"SW": {
+"gics_sector": "Materials",
+"gics_sub": "Paper & Plastic Packaging Products & Materials",
+"name": "Smurfit Westrock"
+},
+"SWK": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Stanley Black & Decker"
+},
+"SWKS": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Skyworks Solutions"
+},
+"SYF": {
+"gics_sector": "Financials",
+"gics_sub": "Consumer Finance",
+"name": "Synchrony Financial"
+},
+"SYK": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Stryker Corporation"
+},
+"SYY": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Food Distributors",
+"name": "Sysco"
+},
+"T": {
+"gics_sector": "Communication Services",
+"gics_sub": "Integrated Telecommunication Services",
+"name": "AT&T"
+},
+"TDG": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "TransDigm Group"
+},
+"TDY": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Equipment & Instruments",
+"name": "Teledyne Technologies"
+},
+"TEL": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Manufacturing Services",
+"name": "TE Connectivity"
+},
+"TER": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductor Materials & Equipment",
+"name": "Teradyne"
+},
+"TFC": {
+"gics_sector": "Financials",
+"gics_sub": "Diversified Banks",
+"name": "Truist Financial"
+},
+"TGT": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Consumer Staples Merchandise Retail",
+"name": "Target Corporation"
+},
+"TJX": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Apparel Retail",
+"name": "TJX Companies"
+},
+"TKO": {
+"gics_sector": "Communication Services",
+"gics_sub": "Movies & Entertainment",
+"name": "TKO Group Holdings"
+},
+"TMO": {
+"gics_sector": "Health Care",
+"gics_sub": "Life Sciences Tools & Services",
+"name": "Thermo Fisher Scientific"
+},
+"TMUS": {
+"gics_sector": "Communication Services",
+"gics_sub": "Wireless Telecommunication Services",
+"name": "T-Mobile US"
+},
+"TPL": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Exploration & Production",
+"name": "Texas Pacific Land Corporation"
+},
+"TPR": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Apparel, Accessories & Luxury Goods",
+"name": "Tapestry, Inc."
+},
+"TRGP": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Storage & Transportation",
+"name": "Targa Resources"
+},
+"TRMB": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Trimble Inc."
+},
+"TROW": {
+"gics_sector": "Financials",
+"gics_sub": "Asset Management & Custody Banks",
+"name": "T. Rowe Price"
+},
+"TRV": {
+"gics_sector": "Financials",
+"gics_sub": "Property & Casualty Insurance",
+"name": "Travelers Companies (The)"
+},
+"TSCO": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Other Specialty Retail",
+"name": "Tractor Supply"
+},
+"TSLA": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Automobile Manufacturers",
+"name": "Tesla, Inc."
+},
+"TSN": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Packaged Foods & Meats",
+"name": "Tyson Foods"
+},
+"TT": {
+"gics_sector": "Industrials",
+"gics_sub": "Building Products",
+"name": "Trane Technologies"
+},
+"TTWO": {
+"gics_sector": "Communication Services",
+"gics_sub": "Interactive Home Entertainment",
+"name": "Take-Two Interactive"
+},
+"TWLO": {
+"gics_sector": "Information Technology",
+"gics_sub": "Systems Software",
+"name": "Twilio"
+},
+"TXN": {
+"gics_sector": "Information Technology",
+"gics_sub": "Semiconductors",
+"name": "Texas Instruments"
+},
+"TXT": {
+"gics_sector": "Industrials",
+"gics_sub": "Aerospace & Defense",
+"name": "Textron"
+},
+"TYL": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Tyler Technologies"
+},
+"UAL": {
+"gics_sector": "Industrials",
+"gics_sub": "Passenger Airlines",
+"name": "United Airlines Holdings"
+},
+"UBER": {
+"gics_sector": "Industrials",
+"gics_sub": "Passenger Ground Transportation",
+"name": "Uber"
+},
+"UDR": {
+"gics_sector": "Real Estate",
+"gics_sub": "Multi-Family Residential REITs",
+"name": "UDR, Inc."
+},
+"UHS": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Facilities",
+"name": "Universal Health Services"
+},
+"ULTA": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Other Specialty Retail",
+"name": "Ulta Beauty"
+},
+"UNH": {
+"gics_sector": "Health Care",
+"gics_sub": "Managed Health Care",
+"name": "UnitedHealth Group"
+},
+"UNP": {
+"gics_sector": "Industrials",
+"gics_sub": "Rail Transportation",
+"name": "Union Pacific Corporation"
+},
+"UPS": {
+"gics_sector": "Industrials",
+"gics_sub": "Air Freight & Logistics",
+"name": "United Parcel Service"
+},
+"URI": {
+"gics_sector": "Industrials",
+"gics_sub": "Trading Companies & Distributors",
+"name": "United Rentals"
+},
+"USB": {
+"gics_sector": "Financials",
+"gics_sub": "Diversified Banks",
+"name": "U.S. Bancorp"
+},
+"V": {
+"gics_sector": "Financials",
+"gics_sub": "Transaction & Payment Processing Services",
+"name": "Visa Inc."
+},
+"VEEV": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Technology",
+"name": "Veeva Systems"
+},
+"VICI": {
+"gics_sector": "Real Estate",
+"gics_sub": "Hotel & Resort REITs",
+"name": "Vici Properties"
+},
+"VLO": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Refining & Marketing",
+"name": "Valero Energy"
+},
+"VLTO": {
+"gics_sector": "Industrials",
+"gics_sub": "Environmental & Facilities Services",
+"name": "Veralto"
+},
+"VMC": {
+"gics_sector": "Materials",
+"gics_sub": "Construction Materials",
+"name": "Vulcan Materials Company"
+},
+"VMRK": {
+"gics_sector": "Real Estate",
+"gics_sub": "Multi-Family Residential REITs",
+"name": "Vivmark Residential"
+},
+"VRSK": {
+"gics_sector": "Industrials",
+"gics_sub": "Research & Consulting Services",
+"name": "Verisk Analytics"
+},
+"VRSN": {
+"gics_sector": "Information Technology",
+"gics_sub": "Internet Services & Infrastructure",
+"name": "Verisign"
+},
+"VRT": {
+"gics_sector": "Industrials",
+"gics_sub": "Electrical Components & Equipment",
+"name": "Vertiv"
+},
+"VRTX": {
+"gics_sector": "Health Care",
+"gics_sub": "Biotechnology",
+"name": "Vertex Pharmaceuticals"
+},
+"VST": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "Vistra Corp."
+},
+"VTR": {
+"gics_sector": "Real Estate",
+"gics_sub": "Health Care REITs",
+"name": "Ventas"
+},
+"VTRS": {
+"gics_sector": "Health Care",
+"gics_sub": "Pharmaceuticals",
+"name": "Viatris"
+},
+"VYLR": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Agricultural Products & Services",
+"name": "Vylor"
+},
+"VZ": {
+"gics_sector": "Communication Services",
+"gics_sub": "Integrated Telecommunication Services",
+"name": "Verizon"
+},
+"WAB": {
+"gics_sector": "Industrials",
+"gics_sub": "Construction Machinery & Heavy Transportation Equipment",
+"name": "Wabtec"
+},
+"WAT": {
+"gics_sector": "Health Care",
+"gics_sub": "Life Sciences Tools & Services",
+"name": "Waters Corporation"
+},
+"WDAY": {
+"gics_sector": "Information Technology",
+"gics_sub": "Application Software",
+"name": "Workday, Inc."
+},
+"WDC": {
+"gics_sector": "Information Technology",
+"gics_sub": "Technology Hardware, Storage & Peripherals",
+"name": "Western Digital"
+},
+"WEC": {
+"gics_sector": "Utilities",
+"gics_sub": "Electric Utilities",
+"name": "WEC Energy Group"
+},
+"WELL": {
+"gics_sector": "Real Estate",
+"gics_sub": "Health Care REITs",
+"name": "Welltower"
+},
+"WFC": {
+"gics_sector": "Financials",
+"gics_sub": "Diversified Banks",
+"name": "Wells Fargo"
+},
+"WM": {
+"gics_sector": "Industrials",
+"gics_sub": "Environmental & Facilities Services",
+"name": "Waste Management"
+},
+"WMB": {
+"gics_sector": "Energy",
+"gics_sub": "Oil & Gas Storage & Transportation",
+"name": "Williams Companies"
+},
+"WMT": {
+"gics_sector": "Consumer Staples",
+"gics_sub": "Consumer Staples Merchandise Retail",
+"name": "Walmart"
+},
+"WRB": {
+"gics_sector": "Financials",
+"gics_sub": "Property & Casualty Insurance",
+"name": "W. R. Berkley Corporation"
+},
+"WSM": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Homefurnishing Retail",
+"name": "Williams-Sonoma, Inc."
+},
+"WST": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Supplies",
+"name": "West Pharmaceutical Services"
+},
+"WTW": {
+"gics_sector": "Financials",
+"gics_sub": "Insurance Brokers",
+"name": "Willis Towers Watson"
+},
+"WY": {
+"gics_sector": "Real Estate",
+"gics_sub": "Timber REITs",
+"name": "Weyerhaeuser"
+},
+"WYNN": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Casinos & Gaming",
+"name": "Wynn Resorts"
+},
+"XEL": {
+"gics_sector": "Utilities",
+"gics_sub": "Multi-Utilities",
+"name": "Xcel Energy"
+},
+"XOM": {
+"gics_sector": "Energy",
+"gics_sub": "Integrated Oil & Gas",
+"name": "ExxonMobil"
+},
+"XYL": {
+"gics_sector": "Industrials",
+"gics_sub": "Industrial Machinery & Supplies & Components",
+"name": "Xylem Inc."
+},
+"XYZ": {
+"gics_sector": "Financials",
+"gics_sub": "Transaction & Payment Processing Services",
+"name": "Block, Inc."
+},
+"YUM": {
+"gics_sector": "Consumer Discretionary",
+"gics_sub": "Restaurants",
+"name": "Yum! Brands"
+},
+"ZBH": {
+"gics_sector": "Health Care",
+"gics_sub": "Health Care Equipment",
+"name": "Zimmer Biomet"
+},
+"ZBRA": {
+"gics_sector": "Information Technology",
+"gics_sub": "Electronic Equipment & Instruments",
+"name": "Zebra Technologies"
+},
+"ZTS": {
+"gics_sector": "Health Care",
+"gics_sub": "Pharmaceuticals",
+"name": "Zoetis"
+}
+},
+"gics": {
+"advertising": {
+"industry": "Media",
+"industry_group": "Media & Entertainment",
+"sector": "Communication Services",
+"sub_industry": "Advertising"
+},
+"aerospaceanddefense": {
+"industry": "Aerospace & Defense",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Aerospace & Defense"
+},
+"agriculturalandfarmmachinery": {
+"industry": "Machinery",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Agricultural & Farm Machinery"
+},
+"agriculturalproductsandservices": {
+"industry": "Food Products",
+"industry_group": "Food, Beverage & Tobacco",
+"sector": "Consumer Staples",
+"sub_industry": "Agricultural Products & Services"
+},
+"airfreightandlogistics": {
+"industry": "Air Freight & Logistics",
+"industry_group": "Transportation",
+"sector": "Industrials",
+"sub_industry": "Air Freight & Logistics"
+},
+"airportservices": {
+"industry": "Transportation Infrastructure",
+"industry_group": "Transportation",
+"sector": "Industrials",
+"sub_industry": "Airport Services"
+},
+"alternativecarriers": {
+"industry": "Diversified Telecommunication Services",
+"industry_group": "Telecommunication Services",
+"sector": "Communication Services",
+"sub_industry": "Alternative Carriers"
+},
+"aluminum": {
+"industry": "Metals & Mining",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Aluminum"
+},
+"apparelaccessoriesandluxurygoods": {
+"industry": "Textiles, Apparel & Luxury Goods",
+"industry_group": "Consumer Durables & Apparel",
+"sector": "Consumer Discretionary",
+"sub_industry": "Apparel, Accessories & Luxury Goods"
+},
+"apparelretail": {
+"industry": "Specialty Retail",
+"industry_group": "Consumer Discretionary Distribution & Retail",
+"sector": "Consumer Discretionary",
+"sub_industry": "Apparel Retail"
+},
+"applicationsoftware": {
+"industry": "Software",
+"industry_group": "Software & Services",
+"sector": "Information Technology",
+"sub_industry": "Application Software"
+},
+"assetmanagementandcustodybanks": {
+"industry": "Capital Markets",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Asset Management & Custody Banks"
+},
+"automobilemanufacturers": {
+"industry": "Automobiles",
+"industry_group": "Automobiles & Components",
+"sector": "Consumer Discretionary",
+"sub_industry": "Automobile Manufacturers"
+},
+"automotivepartsandequipment": {
+"industry": "Automobile Components",
+"industry_group": "Automobiles & Components",
+"sector": "Consumer Discretionary",
+"sub_industry": "Automotive Parts & Equipment"
+},
+"automotiveretail": {
+"industry": "Specialty Retail",
+"industry_group": "Consumer Discretionary Distribution & Retail",
+"sector": "Consumer Discretionary",
+"sub_industry": "Automotive Retail"
+},
+"biotechnology": {
+"industry": "Biotechnology",
+"industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+"sector": "Health Care",
+"sub_industry": "Biotechnology"
+},
+"brewers": {
+"industry": "Beverages",
+"industry_group": "Food, Beverage & Tobacco",
+"sector": "Consumer Staples",
+"sub_industry": "Brewers"
+},
+"broadcasting": {
+"industry": "Media",
+"industry_group": "Media & Entertainment",
+"sector": "Communication Services",
+"sub_industry": "Broadcasting"
+},
+"broadlineretail": {
+"industry": "Broadline Retail",
+"industry_group": "Consumer Discretionary Distribution & Retail",
+"sector": "Consumer Discretionary",
+"sub_industry": "Broadline Retail"
+},
+"buildingproducts": {
+"industry": "Building Products",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Building Products"
+},
+"cableandsatellite": {
+"industry": "Media",
+"industry_group": "Media & Entertainment",
+"sector": "Communication Services",
+"sub_industry": "Cable & Satellite"
+},
+"cargogroundtransportation": {
+"industry": "Ground Transportation",
+"industry_group": "Transportation",
+"sector": "Industrials",
+"sub_industry": "Cargo Ground Transportation"
+},
+"casinosandgaming": {
+"industry": "Hotels, Restaurants & Leisure",
+"industry_group": "Consumer Services",
+"sector": "Consumer Discretionary",
+"sub_industry": "Casinos & Gaming"
+},
+"coalandconsumablefuels": {
+"industry": "Oil, Gas & Consumable Fuels",
+"industry_group": "Energy",
+"sector": "Energy",
+"sub_industry": "Coal & Consumable Fuels"
+},
+"commercialandresidentialmortgagefinance": {
+"industry": "Financial Services",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Commercial & Residential Mortgage Finance"
+},
+"commercialprinting": {
+"industry": "Commercial Services & Supplies",
+"industry_group": "Commercial & Professional Services",
+"sector": "Industrials",
+"sub_industry": "Commercial Printing"
+},
+"commoditychemicals": {
+"industry": "Chemicals",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Commodity Chemicals"
+},
+"communicationsequipment": {
+"industry": "Communications Equipment",
+"industry_group": "Technology Hardware & Equipment",
+"sector": "Information Technology",
+"sub_industry": "Communications Equipment"
+},
+"computerandelectronicsretail": {
+"industry": "Specialty Retail",
+"industry_group": "Consumer Discretionary Distribution & Retail",
+"sector": "Consumer Discretionary",
+"sub_industry": "Computer & Electronics Retail"
+},
+"constructionandengineering": {
+"industry": "Construction & Engineering",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Construction & Engineering"
+},
+"constructionmachineryandheavytransportationequipment": {
+"industry": "Machinery",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Construction Machinery & Heavy Transportation Equipment"
+},
+"constructionmaterials": {
+"industry": "Construction Materials",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Construction Materials"
+},
+"consumerelectronics": {
+"industry": "Household Durables",
+"industry_group": "Consumer Durables & Apparel",
+"sector": "Consumer Discretionary",
+"sub_industry": "Consumer Electronics"
+},
+"consumerfinance": {
+"industry": "Consumer Finance",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Consumer Finance"
+},
+"consumerstaplesmerchandiseretail": {
+"industry": "Consumer Staples Distribution & Retail",
+"industry_group": "Consumer Staples Distribution & Retail",
+"sector": "Consumer Staples",
+"sub_industry": "Consumer Staples Merchandise Retail"
+},
+"copper": {
+"industry": "Metals & Mining",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Copper"
+},
+"datacenterreits": {
+"industry": "Specialized REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Data Center REITs"
+},
+"dataprocessingandoutsourcedservices": {
+"industry": "Professional Services",
+"industry_group": "Commercial & Professional Services",
+"sector": "Industrials",
+"sub_industry": "Data Processing & Outsourced Services"
+},
+"distillersandvintners": {
+"industry": "Beverages",
+"industry_group": "Food, Beverage & Tobacco",
+"sector": "Consumer Staples",
+"sub_industry": "Distillers & Vintners"
+},
+"distributors": {
+"industry": "Distributors",
+"industry_group": "Consumer Discretionary Distribution & Retail",
+"sector": "Consumer Discretionary",
+"sub_industry": "Distributors"
+},
+"diversifiedbanks": {
+"industry": "Banks",
+"industry_group": "Banks",
+"sector": "Financials",
+"sub_industry": "Diversified Banks"
+},
+"diversifiedcapitalmarkets": {
+"industry": "Capital Markets",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Diversified Capital Markets"
+},
+"diversifiedchemicals": {
+"industry": "Chemicals",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Diversified Chemicals"
+},
+"diversifiedfinancialservices": {
+"industry": "Financial Services",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Diversified Financial Services"
+},
+"diversifiedmetalsandmining": {
+"industry": "Metals & Mining",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Diversified Metals & Mining"
+},
+"diversifiedrealestateactivities": {
+"industry": "Real Estate Management & Development",
+"industry_group": "Real Estate Management & Development",
+"sector": "Real Estate",
+"sub_industry": "Diversified Real Estate Activities"
+},
+"diversifiedreits": {
+"industry": "Diversified REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Diversified REITs"
+},
+"diversifiedsupportservices": {
+"industry": "Commercial Services & Supplies",
+"industry_group": "Commercial & Professional Services",
+"sector": "Industrials",
+"sub_industry": "Diversified Support Services"
+},
+"drugretail": {
+"industry": "Consumer Staples Distribution & Retail",
+"industry_group": "Consumer Staples Distribution & Retail",
+"sector": "Consumer Staples",
+"sub_industry": "Drug Retail"
+},
+"educationservices": {
+"industry": "Diversified Consumer Services",
+"industry_group": "Consumer Services",
+"sector": "Consumer Discretionary",
+"sub_industry": "Education Services"
+},
+"electricalcomponentsandequipment": {
+"industry": "Electrical Equipment",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Electrical Components & Equipment"
+},
+"electricutilities": {
+"industry": "Electric Utilities",
+"industry_group": "Utilities",
+"sector": "Utilities",
+"sub_industry": "Electric Utilities"
+},
+"electroniccomponents": {
+"industry": "Electronic Equipment, Instruments & Components",
+"industry_group": "Technology Hardware & Equipment",
+"sector": "Information Technology",
+"sub_industry": "Electronic Components"
+},
+"electronicequipmentandinstruments": {
+"industry": "Electronic Equipment, Instruments & Components",
+"industry_group": "Technology Hardware & Equipment",
+"sector": "Information Technology",
+"sub_industry": "Electronic Equipment & Instruments"
+},
+"electronicmanufacturingservices": {
+"industry": "Electronic Equipment, Instruments & Components",
+"industry_group": "Technology Hardware & Equipment",
+"sector": "Information Technology",
+"sub_industry": "Electronic Manufacturing Services"
+},
+"environmentalandfacilitiesservices": {
+"industry": "Commercial Services & Supplies",
+"industry_group": "Commercial & Professional Services",
+"sector": "Industrials",
+"sub_industry": "Environmental & Facilities Services"
+},
+"fertilizersandagriculturalchemicals": {
+"industry": "Chemicals",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Fertilizers & Agricultural Chemicals"
+},
+"financialexchangesanddata": {
+"industry": "Capital Markets",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Financial Exchanges & Data"
+},
+"fooddistributors": {
+"industry": "Consumer Staples Distribution & Retail",
+"industry_group": "Consumer Staples Distribution & Retail",
+"sector": "Consumer Staples",
+"sub_industry": "Food Distributors"
+},
+"foodretail": {
+"industry": "Consumer Staples Distribution & Retail",
+"industry_group": "Consumer Staples Distribution & Retail",
+"sector": "Consumer Staples",
+"sub_industry": "Food Retail"
+},
+"footwear": {
+"industry": "Textiles, Apparel & Luxury Goods",
+"industry_group": "Consumer Durables & Apparel",
+"sector": "Consumer Discretionary",
+"sub_industry": "Footwear"
+},
+"forestproducts": {
+"industry": "Paper & Forest Products",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Forest Products"
+},
+"gasutilities": {
+"industry": "Gas Utilities",
+"industry_group": "Utilities",
+"sector": "Utilities",
+"sub_industry": "Gas Utilities"
+},
+"gold": {
+"industry": "Metals & Mining",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Gold"
+},
+"healthcaredistributors": {
+"industry": "Health Care Providers & Services",
+"industry_group": "Health Care Equipment & Services",
+"sector": "Health Care",
+"sub_industry": "Health Care Distributors"
+},
+"healthcareequipment": {
+"industry": "Health Care Equipment & Supplies",
+"industry_group": "Health Care Equipment & Services",
+"sector": "Health Care",
+"sub_industry": "Health Care Equipment"
+},
+"healthcarefacilities": {
+"industry": "Health Care Providers & Services",
+"industry_group": "Health Care Equipment & Services",
+"sector": "Health Care",
+"sub_industry": "Health Care Facilities"
+},
+"healthcarereits": {
+"industry": "Health Care REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Health Care REITs"
+},
+"healthcareservices": {
+"industry": "Health Care Providers & Services",
+"industry_group": "Health Care Equipment & Services",
+"sector": "Health Care",
+"sub_industry": "Health Care Services"
+},
+"healthcaresupplies": {
+"industry": "Health Care Equipment & Supplies",
+"industry_group": "Health Care Equipment & Services",
+"sector": "Health Care",
+"sub_industry": "Health Care Supplies"
+},
+"healthcaretechnology": {
+"industry": "Health Care Technology",
+"industry_group": "Health Care Equipment & Services",
+"sector": "Health Care",
+"sub_industry": "Health Care Technology"
+},
+"heavyelectricalequipment": {
+"industry": "Electrical Equipment",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Heavy Electrical Equipment"
+},
+"highwaysandrailtracks": {
+"industry": "Transportation Infrastructure",
+"industry_group": "Transportation",
+"sector": "Industrials",
+"sub_industry": "Highways & Railtracks"
+},
+"homebuilding": {
+"industry": "Household Durables",
+"industry_group": "Consumer Durables & Apparel",
+"sector": "Consumer Discretionary",
+"sub_industry": "Homebuilding"
+},
+"homefurnishingretail": {
+"industry": "Specialty Retail",
+"industry_group": "Consumer Discretionary Distribution & Retail",
+"sector": "Consumer Discretionary",
+"sub_industry": "Homefurnishing Retail"
+},
+"homefurnishings": {
+"industry": "Household Durables",
+"industry_group": "Consumer Durables & Apparel",
+"sector": "Consumer Discretionary",
+"sub_industry": "Home Furnishings"
+},
+"homeimprovementretail": {
+"industry": "Specialty Retail",
+"industry_group": "Consumer Discretionary Distribution & Retail",
+"sector": "Consumer Discretionary",
+"sub_industry": "Home Improvement Retail"
+},
+"hotelandresortreits": {
+"industry": "Hotel & Resort REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Hotel & Resort REITs"
+},
+"hotelsresortsandcruiselines": {
+"industry": "Hotels, Restaurants & Leisure",
+"industry_group": "Consumer Services",
+"sector": "Consumer Discretionary",
+"sub_industry": "Hotels, Resorts & Cruise Lines"
+},
+"householdappliances": {
+"industry": "Household Durables",
+"industry_group": "Consumer Durables & Apparel",
+"sector": "Consumer Discretionary",
+"sub_industry": "Household Appliances"
+},
+"householdproducts": {
+"industry": "Household Products",
+"industry_group": "Household & Personal Products",
+"sector": "Consumer Staples",
+"sub_industry": "Household Products"
+},
+"housewaresandspecialties": {
+"industry": "Household Durables",
+"industry_group": "Consumer Durables & Apparel",
+"sector": "Consumer Discretionary",
+"sub_industry": "Housewares & Specialties"
+},
+"humanresourceandemploymentservices": {
+"industry": "Professional Services",
+"industry_group": "Commercial & Professional Services",
+"sector": "Industrials",
+"sub_industry": "Human Resource & Employment Services"
+},
+"independentpowerproducersandenergytraders": {
+"industry": "Independent Power and Renewable Electricity Producers",
+"industry_group": "Utilities",
+"sector": "Utilities",
+"sub_industry": "Independent Power Producers & Energy Traders"
+},
+"industrialconglomerates": {
+"industry": "Industrial Conglomerates",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Industrial Conglomerates"
+},
+"industrialgases": {
+"industry": "Chemicals",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Industrial Gases"
+},
+"industrialmachineryandsuppliesandcomponents": {
+"industry": "Machinery",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Industrial Machinery & Supplies & Components"
+},
+"industrialreits": {
+"industry": "Industrial REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Industrial REITs"
+},
+"insurancebrokers": {
+"industry": "Insurance",
+"industry_group": "Insurance",
+"sector": "Financials",
+"sub_industry": "Insurance Brokers"
+},
+"integratedoilandgas": {
+"industry": "Oil, Gas & Consumable Fuels",
+"industry_group": "Energy",
+"sector": "Energy",
+"sub_industry": "Integrated Oil & Gas"
+},
+"integratedtelecommunicationservices": {
+"industry": "Diversified Telecommunication Services",
+"industry_group": "Telecommunication Services",
+"sector": "Communication Services",
+"sub_industry": "Integrated Telecommunication Services"
+},
+"interactivehomeentertainment": {
+"industry": "Entertainment",
+"industry_group": "Media & Entertainment",
+"sector": "Communication Services",
+"sub_industry": "Interactive Home Entertainment"
+},
+"interactivemediaandservices": {
+"industry": "Interactive Media & Services",
+"industry_group": "Media & Entertainment",
+"sector": "Communication Services",
+"sub_industry": "Interactive Media & Services"
+},
+"internetservicesandinfrastructure": {
+"industry": "IT Services",
+"industry_group": "Software & Services",
+"sector": "Information Technology",
+"sub_industry": "Internet Services & Infrastructure"
+},
+"investmentbankingandbrokerage": {
+"industry": "Capital Markets",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Investment Banking & Brokerage"
+},
+"itconsultingandotherservices": {
+"industry": "IT Services",
+"industry_group": "Software & Services",
+"sector": "Information Technology",
+"sub_industry": "IT Consulting & Other Services"
+},
+"leisurefacilities": {
+"industry": "Hotels, Restaurants & Leisure",
+"industry_group": "Consumer Services",
+"sector": "Consumer Discretionary",
+"sub_industry": "Leisure Facilities"
+},
+"leisureproducts": {
+"industry": "Leisure Products",
+"industry_group": "Consumer Durables & Apparel",
+"sector": "Consumer Discretionary",
+"sub_industry": "Leisure Products"
+},
+"lifeandhealthinsurance": {
+"industry": "Insurance",
+"industry_group": "Insurance",
+"sector": "Financials",
+"sub_industry": "Life & Health Insurance"
+},
+"lifesciencestoolsandservices": {
+"industry": "Life Sciences Tools & Services",
+"industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+"sector": "Health Care",
+"sub_industry": "Life Sciences Tools & Services"
+},
+"managedhealthcare": {
+"industry": "Health Care Providers & Services",
+"industry_group": "Health Care Equipment & Services",
+"sector": "Health Care",
+"sub_industry": "Managed Health Care"
+},
+"marineportsandservices": {
+"industry": "Transportation Infrastructure",
+"industry_group": "Transportation",
+"sector": "Industrials",
+"sub_industry": "Marine Ports & Services"
+},
+"marinetransportation": {
+"industry": "Marine Transportation",
+"industry_group": "Transportation",
+"sector": "Industrials",
+"sub_industry": "Marine Transportation"
+},
+"metalglassandplasticcontainers": {
+"industry": "Containers & Packaging",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Metal, Glass & Plastic Containers"
+},
+"mortgagereits": {
+"industry": "Mortgage Real Estate Investment Trusts (REITs)",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Mortgage REITs"
+},
+"motorcyclemanufacturers": {
+"industry": "Automobiles",
+"industry_group": "Automobiles & Components",
+"sector": "Consumer Discretionary",
+"sub_industry": "Motorcycle Manufacturers"
+},
+"moviesandentertainment": {
+"industry": "Entertainment",
+"industry_group": "Media & Entertainment",
+"sector": "Communication Services",
+"sub_industry": "Movies & Entertainment"
+},
+"multifamilyresidentialreits": {
+"industry": "Residential REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Multi-Family Residential REITs"
+},
+"multilineinsurance": {
+"industry": "Insurance",
+"industry_group": "Insurance",
+"sector": "Financials",
+"sub_industry": "Multi-line Insurance"
+},
+"multisectorholdings": {
+"industry": "Financial Services",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Multi-Sector Holdings"
+},
+"multiutilities": {
+"industry": "Multi-Utilities",
+"industry_group": "Utilities",
+"sector": "Utilities",
+"sub_industry": "Multi-Utilities"
+},
+"officereits": {
+"industry": "Office REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Office REITs"
+},
+"officeservicesandsupplies": {
+"industry": "Commercial Services & Supplies",
+"industry_group": "Commercial & Professional Services",
+"sector": "Industrials",
+"sub_industry": "Office Services & Supplies"
+},
+"oilandgasdrilling": {
+"industry": "Energy Equipment & Services",
+"industry_group": "Energy",
+"sector": "Energy",
+"sub_industry": "Oil & Gas Drilling"
+},
+"oilandgasequipmentandservices": {
+"industry": "Energy Equipment & Services",
+"industry_group": "Energy",
+"sector": "Energy",
+"sub_industry": "Oil & Gas Equipment & Services"
+},
+"oilandgasexplorationandproduction": {
+"industry": "Oil, Gas & Consumable Fuels",
+"industry_group": "Energy",
+"sector": "Energy",
+"sub_industry": "Oil & Gas Exploration & Production"
+},
+"oilandgasrefiningandmarketing": {
+"industry": "Oil, Gas & Consumable Fuels",
+"industry_group": "Energy",
+"sector": "Energy",
+"sub_industry": "Oil & Gas Refining & Marketing"
+},
+"oilandgasstorageandtransportation": {
+"industry": "Oil, Gas & Consumable Fuels",
+"industry_group": "Energy",
+"sector": "Energy",
+"sub_industry": "Oil & Gas Storage & Transportation"
+},
+"otherspecializedreits": {
+"industry": "Specialized REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Other Specialized REITs"
+},
+"otherspecialtyretail": {
+"industry": "Specialty Retail",
+"industry_group": "Consumer Discretionary Distribution & Retail",
+"sector": "Consumer Discretionary",
+"sub_industry": "Other Specialty Retail"
+},
+"packagedfoodsandmeats": {
+"industry": "Food Products",
+"industry_group": "Food, Beverage & Tobacco",
+"sector": "Consumer Staples",
+"sub_industry": "Packaged Foods & Meats"
+},
+"paperandplasticpackagingproductsandmaterials": {
+"industry": "Containers & Packaging",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Paper & Plastic Packaging Products & Materials"
+},
+"paperproducts": {
+"industry": "Paper & Forest Products",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Paper Products"
+},
+"passengerairlines": {
+"industry": "Passenger Airlines",
+"industry_group": "Transportation",
+"sector": "Industrials",
+"sub_industry": "Passenger Airlines"
+},
+"passengergroundtransportation": {
+"industry": "Ground Transportation",
+"industry_group": "Transportation",
+"sector": "Industrials",
+"sub_industry": "Passenger Ground Transportation"
+},
+"personalcareproducts": {
+"industry": "Personal Care Products",
+"industry_group": "Household & Personal Products",
+"sector": "Consumer Staples",
+"sub_industry": "Personal Care Products"
+},
+"pharmaceuticals": {
+"industry": "Pharmaceuticals",
+"industry_group": "Pharmaceuticals, Biotechnology & Life Sciences",
+"sector": "Health Care",
+"sub_industry": "Pharmaceuticals"
+},
+"preciousmetalsandminerals": {
+"industry": "Metals & Mining",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Precious Metals & Minerals"
+},
+"propertyandcasualtyinsurance": {
+"industry": "Insurance",
+"industry_group": "Insurance",
+"sector": "Financials",
+"sub_industry": "Property & Casualty Insurance"
+},
+"publishing": {
+"industry": "Media",
+"industry_group": "Media & Entertainment",
+"sector": "Communication Services",
+"sub_industry": "Publishing"
+},
+"railtransportation": {
+"industry": "Ground Transportation",
+"industry_group": "Transportation",
+"sector": "Industrials",
+"sub_industry": "Rail Transportation"
+},
+"realestatedevelopment": {
+"industry": "Real Estate Management & Development",
+"industry_group": "Real Estate Management & Development",
+"sector": "Real Estate",
+"sub_industry": "Real Estate Development"
+},
+"realestateoperatingcompanies": {
+"industry": "Real Estate Management & Development",
+"industry_group": "Real Estate Management & Development",
+"sector": "Real Estate",
+"sub_industry": "Real Estate Operating Companies"
+},
+"realestateservices": {
+"industry": "Real Estate Management & Development",
+"industry_group": "Real Estate Management & Development",
+"sector": "Real Estate",
+"sub_industry": "Real Estate Services"
+},
+"regionalbanks": {
+"industry": "Banks",
+"industry_group": "Banks",
+"sector": "Financials",
+"sub_industry": "Regional Banks"
+},
+"reinsurance": {
+"industry": "Insurance",
+"industry_group": "Insurance",
+"sector": "Financials",
+"sub_industry": "Reinsurance"
+},
+"renewableelectricity": {
+"industry": "Independent Power and Renewable Electricity Producers",
+"industry_group": "Utilities",
+"sector": "Utilities",
+"sub_industry": "Renewable Electricity"
+},
+"researchandconsultingservices": {
+"industry": "Professional Services",
+"industry_group": "Commercial & Professional Services",
+"sector": "Industrials",
+"sub_industry": "Research & Consulting Services"
+},
+"restaurants": {
+"industry": "Hotels, Restaurants & Leisure",
+"industry_group": "Consumer Services",
+"sector": "Consumer Discretionary",
+"sub_industry": "Restaurants"
+},
+"retailreits": {
+"industry": "Retail REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Retail REITs"
+},
+"securityandalarmservices": {
+"industry": "Commercial Services & Supplies",
+"industry_group": "Commercial & Professional Services",
+"sector": "Industrials",
+"sub_industry": "Security & Alarm Services"
+},
+"selfstoragereits": {
+"industry": "Specialized REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Self-Storage REITs"
+},
+"semiconductormaterialsandequipment": {
+"industry": "Semiconductors & Semiconductor Equipment",
+"industry_group": "Semiconductors & Semiconductor Equipment",
+"sector": "Information Technology",
+"sub_industry": "Semiconductor Materials & Equipment"
+},
+"semiconductors": {
+"industry": "Semiconductors & Semiconductor Equipment",
+"industry_group": "Semiconductors & Semiconductor Equipment",
+"sector": "Information Technology",
+"sub_industry": "Semiconductors"
+},
+"silver": {
+"industry": "Metals & Mining",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Silver"
+},
+"singlefamilyresidentialreits": {
+"industry": "Residential REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Single-Family Residential REITs"
+},
+"softdrinksandnonalcoholicbeverages": {
+"industry": "Beverages",
+"industry_group": "Food, Beverage & Tobacco",
+"sector": "Consumer Staples",
+"sub_industry": "Soft Drinks & Non-alcoholic Beverages"
+},
+"specializedconsumerservices": {
+"industry": "Diversified Consumer Services",
+"industry_group": "Consumer Services",
+"sector": "Consumer Discretionary",
+"sub_industry": "Specialized Consumer Services"
+},
+"specializedfinance": {
+"industry": "Financial Services",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Specialized Finance"
+},
+"specialtychemicals": {
+"industry": "Chemicals",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Specialty Chemicals"
+},
+"steel": {
+"industry": "Metals & Mining",
+"industry_group": "Materials",
+"sector": "Materials",
+"sub_industry": "Steel"
+},
+"systemssoftware": {
+"industry": "Software",
+"industry_group": "Software & Services",
+"sector": "Information Technology",
+"sub_industry": "Systems Software"
+},
+"technologydistributors": {
+"industry": "Electronic Equipment, Instruments & Components",
+"industry_group": "Technology Hardware & Equipment",
+"sector": "Information Technology",
+"sub_industry": "Technology Distributors"
+},
+"technologyhardwarestorageandperipherals": {
+"industry": "Technology Hardware, Storage & Peripherals",
+"industry_group": "Technology Hardware & Equipment",
+"sector": "Information Technology",
+"sub_industry": "Technology Hardware, Storage & Peripherals"
+},
+"telecomtowerreits": {
+"industry": "Specialized REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Telecom Tower REITs"
+},
+"textiles": {
+"industry": "Textiles, Apparel & Luxury Goods",
+"industry_group": "Consumer Durables & Apparel",
+"sector": "Consumer Discretionary",
+"sub_industry": "Textiles"
+},
+"timberreits": {
+"industry": "Specialized REITs",
+"industry_group": "Equity Real Estate Investment Trusts (REITs)",
+"sector": "Real Estate",
+"sub_industry": "Timber REITs"
+},
+"tiresandrubber": {
+"industry": "Automobile Components",
+"industry_group": "Automobiles & Components",
+"sector": "Consumer Discretionary",
+"sub_industry": "Tires & Rubber"
+},
+"tobacco": {
+"industry": "Tobacco",
+"industry_group": "Food, Beverage & Tobacco",
+"sector": "Consumer Staples",
+"sub_industry": "Tobacco"
+},
+"tradingcompaniesanddistributors": {
+"industry": "Trading Companies & Distributors",
+"industry_group": "Capital Goods",
+"sector": "Industrials",
+"sub_industry": "Trading Companies & Distributors"
+},
+"transactionandpaymentprocessingservices": {
+"industry": "Financial Services",
+"industry_group": "Financial Services",
+"sector": "Financials",
+"sub_industry": "Transaction & Payment Processing Services"
+},
+"waterutilities": {
+"industry": "Water Utilities",
+"industry_group": "Utilities",
+"sector": "Utilities",
+"sub_industry": "Water Utilities"
+},
+"wirelesstelecommunicationservices": {
+"industry": "Wireless Telecommunication Services",
+"industry_group": "Telecommunication Services",
+"sector": "Communication Services",
+"sub_industry": "Wireless Telecommunication Services"
+}
+},
+"saved_at": "2026-12-15T17:14:32+00:00",
+"source": "Wikipedia"
+}

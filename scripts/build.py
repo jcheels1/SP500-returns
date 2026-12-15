@@ -30,18 +30,60 @@ YAHOO = "https://query{n}.finance.yahoo.com/v8/finance/chart/{sym}?range=5y&inte
 NY = ZoneInfo("America/New_York")
 
 
-def get(url, binary=False, tries=4):
+# Wikimedia asks automated clients for a descriptive User-Agent; a generic browser string from a
+# shared cloud IP (GitHub Actions) is what gets HTTP 429.
+WIKI_UA = {"User-Agent": "SP500-returns-dashboard/1.1 (https://github.com/jcheels1/SP500-returns; scheduled data refresh) python-requests"}
+CLASS_CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "classification_cache.json")
+
+
+def get(url, binary=False, tries=4, headers=None):
     last = None
+    hdr = headers or (WIKI_UA if "wikipedia.org" in url else UA)
     for i in range(tries):
+        wait = 2 + 3 * i
         try:
-            r = requests.get(url, headers=UA, timeout=45)
+            r = requests.get(url, headers=hdr, timeout=45)
             if r.status_code == 200:
                 return r.content if binary else r.text
             last = f"HTTP {r.status_code}"
+            if r.status_code in (429, 503):
+                try:
+                    wait = min(max(int(r.headers.get("Retry-After", "")), wait), 120)
+                except ValueError:
+                    wait = 15 * (i + 1)
         except Exception as e:  # network hiccup
             last = str(e)
-        time.sleep(2 + 3 * i)
+        if i < tries - 1:
+            time.sleep(wait)
     raise RuntimeError(f"GET failed {url}: {last}")
+
+
+def load_classification(workdir, prev_path=None):
+    """GICS hierarchy and per-ticker classification. Live from Wikipedia when it answers (and the
+    cache is refreshed); otherwise the last good copy in classification_cache.json, so a Wikipedia
+    outage or rate limit does not stop the refresh. Returns (gics, cls, source_note)."""
+    try:
+        gics = load_gics(workdir)
+        src, cls = load_class(workdir)
+        with open(CLASS_CACHE, "w") as f:
+            json.dump({"saved_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                       "source": src, "gics": gics, "cls": cls}, f, indent=0, sort_keys=True)
+        return gics, cls, src
+    except Exception as e:
+        print(f"WARNING: live classification unavailable ({e}); using cached copy", file=sys.stderr)
+    if os.path.exists(CLASS_CACHE):
+        c = json.load(open(CLASS_CACHE))
+        gics, cls = c["gics"], c["cls"]
+        note = f"{c['source']} (cached {c['saved_at'][:10]}; live source unavailable this run)"
+    else:
+        gics, cls, note = {}, {}, "previous build (live source and cache unavailable)"
+    # names added since the cache was saved: keep whatever the previous build had for them
+    if prev_path and os.path.exists(prev_path):
+        for r in json.load(open(prev_path)).get("rows", []):
+            if r["ticker"] not in cls and r.get("sub_industry") not in (None, "Unclassified"):
+                cls[r["ticker"]] = {"name": r["name"], "gics_sector": r["sector"], "gics_sub": r["sub_industry"]}
+                gics.setdefault(norm(r["sub_industry"]), {k: r[k] for k in ("sector", "industry_group", "industry", "sub_industry")})
+    return gics, cls, note
 
 
 # ---------------- constituents ----------------
@@ -271,8 +313,7 @@ def main():
     os.makedirs(a.workdir, exist_ok=True)
 
     spy_asof, holdings = load_spy(a.workdir)
-    gics = load_gics(a.workdir)
-    class_src, cls = load_class(a.workdir)
+    gics, cls, class_src = load_classification(a.workdir, a.prev)
 
     tickers = [h["ticker"] for h in holdings]
     refs = ["SPY", "RSP"]
