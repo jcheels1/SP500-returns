@@ -186,8 +186,14 @@ NASDAQ = "https://api.nasdaq.com/api/quote/{sym}/historical?assetclass={ac}&from
 NASDAQ_HDR = {**UA, "Accept": "application/json, text/plain, */*", "Origin": "https://www.nasdaq.com",
               "Referer": "https://www.nasdaq.com/"}
 ETFS = {"SPY", "RSP"}
-HISTORY_START = dt.date(2021, 10, 1)   # enough trading days for a 200-day average on 2022-09-30
-BREADTH_START = dt.date(2022, 9, 30)
+HISTORY_START = dt.date(2014, 1, 1)    # enough trading days for a 200-day average on 2014-12-31
+BREADTH_START = dt.date(2014, 12, 31)
+# Nasdaq's API serves only the last 10 years. Older closes come from history/closes_archive.json.gz:
+# seeded from Yahoo Finance (2014-2017) and topped up on every run with Nasdaq closes that are
+# about to roll out of Nasdaq's window, so the history stays continuous.
+ARCHIVE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "history", "closes_archive.json.gz")
+ARCHIVE_KEEP_YEARS = 9   # dates older than this many years are written to the archive
+YAHOO_UA = {"User-Agent": "Mozilla/5.0"}  # Yahoo answers 429 to fuller browser strings from cloud IPs
 MA_WINDOWS = (20, 50, 100, 200)
 OHLC = {}  # full daily bars kept for SPY (price panel on the breadth chart)
 
@@ -247,7 +253,7 @@ def yahoo_series(tic):
     last = None
     for i in range(2):
         try:
-            r = requests.get(YAHOO.format(n=1 + (i % 2), sym=sym), headers=UA, timeout=30)
+            r = requests.get(YAHOO.format(n=1 + (i % 2), sym=sym), headers=YAHOO_UA, timeout=30)
             if r.status_code == 200:
                 res = r.json()["chart"]["result"][0]
                 ts = res.get("timestamp") or []
@@ -266,6 +272,134 @@ def yahoo_series(tic):
             last = str(e)
         time.sleep(1.5 * (i + 1))
     raise RuntimeError(f"{tic}: {last}")
+
+
+def yahoo_range(tic, start, end, tries=4):
+    """Daily bars between two dates from Yahoo: {date: (open, high, low, close)} (split-adjusted)."""
+    sym = tic.replace(".", "-")
+    p1 = int(dt.datetime.combine(start, dt.time(), dt.timezone.utc).timestamp())
+    p2 = int(dt.datetime.combine(end, dt.time(), dt.timezone.utc).timestamp())
+    last = None
+    for i in range(tries):
+        try:
+            r = requests.get(f"https://query{1 + i % 2}.finance.yahoo.com/v8/finance/chart/{sym}"
+                             f"?period1={p1}&period2={p2}&interval=1d", headers=YAHOO_UA, timeout=30)
+            if r.status_code == 200:
+                res = r.json()["chart"]["result"][0]
+                q = res["indicators"]["quote"][0]
+                out = {}
+                for j, t in enumerate(res.get("timestamp") or []):
+                    c = (q.get("close") or [None])[j]
+                    if c is None:
+                        continue
+                    out[dt.datetime.fromtimestamp(t, NY).date()] = (q["open"][j], q["high"][j], q["low"][j], float(c))
+                return out
+            last = f"HTTP {r.status_code}"
+            if r.status_code == 404:
+                return {}
+        except Exception as e:
+            last = str(e)
+        time.sleep(20 if last == "HTTP 429" else 2 * (i + 1))
+    raise RuntimeError(f"yahoo {tic}: {last}")
+
+
+def _overlap_scale(old, s):
+    """Median Nasdaq/archive ratio on shared dates and its spread. A constant ratio other than 1
+    means a later split or spin-off that one source adjusted for and the other did not; a ratio that
+    drifts means the two series are not the same security, so the archive is not used."""
+    ov = [d for d in old if d in s and old[d]]
+    if len(ov) < 10:
+        return None, None
+    rat = sorted(s[d] / old[d] for d in ov)
+    med = rat[len(rat) // 2]
+    return med, (rat[-1] - rat[0]) / med
+
+
+def merge_archive(series, today):
+    """Extend each Nasdaq series back to HISTORY_START from the archive (stored on Nasdaq's price
+    basis), seeding it from Yahoo for names it lacks and topping it up with Nasdaq closes about to
+    leave Nasdaq's 10-year window. Returns notes for the build log."""
+    import gzip
+    arch = {"close": {}, "spy_ohlc": {}, "no_history": [], "excluded": {}}
+    if os.path.exists(ARCHIVE):
+        with gzip.open(ARCHIVE, "rt") as f:
+            arch = json.load(f)
+    for k, v in (("no_history", []), ("excluded", {}), ("spy_ohlc", {})):
+        arch.setdefault(k, v)
+    changed, notes = False, {"seeded": [], "scaled": {}, "excluded": {}, "seed_failed": {}}
+    window_start = today - relativedelta(years=10)
+    keep_before = today - relativedelta(years=ARCHIVE_KEEP_YEARS)
+    for t, s in series.items():
+        if not s or t in arch["excluded"]:
+            continue
+        first = min(s)
+        old = {dt.date.fromisoformat(k): v for k, v in arch["close"].get(t, {}).items()}
+        if not old and t not in arch["no_history"]:
+            if first > window_start + dt.timedelta(days=10):
+                arch["no_history"].append(t)      # listed inside Nasdaq's window: nothing older
+                changed = True
+                continue
+            try:   # seed from Yahoo, with ~2 months of overlap to line the two sources up
+                bars = yahoo_range(t, HISTORY_START, first + dt.timedelta(days=60))
+                time.sleep(0.3)
+            except Exception as e:
+                notes["seed_failed"][t] = str(e)
+                continue
+            if not bars:
+                arch["no_history"].append(t)
+                changed = True
+                continue
+            yv = {d: b[3] for d, b in bars.items()}
+            med, spread = _overlap_scale(yv, s)
+            if med is None or spread > 0.03:
+                arch["excluded"][t] = f"Yahoo and Nasdaq disagree on overlap (spread {spread})"
+                notes["excluded"][t] = spread
+                changed = True
+                continue
+            scale = med if abs(med - 1) > 0.002 else 1.0
+            if scale != 1.0:
+                notes["scaled"][t] = round(scale, 4)
+            old = {d: v * scale for d, v in yv.items() if d < first}
+            if t == "SPY":
+                arch["spy_ohlc"] = {d.isoformat(): [round(x * scale, 4) for x in b] for d, b in bars.items() if d < first and None not in b}
+            arch["close"][t] = {d.isoformat(): round(v, 6) for d, v in old.items()}
+            notes["seeded"].append(t)
+            changed = True
+        elif old:
+            # archive already on Nasdaq's basis; re-check against the overlap in case Nasdaq has
+            # since re-adjusted its history for a new split or spin-off
+            med, spread = _overlap_scale(old, s)
+            if med is not None and abs(med - 1) > 0.02 and spread < 0.03:
+                old = {d: v * med for d, v in old.items()}
+                arch["close"][t] = {d.isoformat(): round(v, 6) for d, v in old.items()}
+                notes["scaled"][t] = round(med, 4)
+                changed = True
+        for d, v in old.items():
+            if d < first:
+                s[d] = v
+        # top up with closes about to leave Nasdaq's 10-year window
+        cur = arch["close"].setdefault(t, {}) if (old or t in arch["close"]) else None
+        if cur is not None:
+            new = {d.isoformat(): round(v, 6) for d, v in s.items() if first <= d < keep_before and d.isoformat() not in cur}
+            if new:
+                cur.update(new)
+                changed = True
+    spy_now = OHLC.get("SPY", {})
+    for d, b in spy_now.items():
+        if d < keep_before and d.isoformat() not in arch["spy_ohlc"]:
+            arch["spy_ohlc"][d.isoformat()] = [round(x, 4) for x in b]
+            changed = True
+    for k, b in arch["spy_ohlc"].items():
+        d = dt.date.fromisoformat(k)
+        if d not in spy_now:
+            spy_now[d] = tuple(b)
+    OHLC["SPY"] = spy_now
+    if changed:
+        os.makedirs(os.path.dirname(ARCHIVE), exist_ok=True)
+        arch["saved_at"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        with gzip.open(ARCHIVE, "wt") as f:
+            json.dump(arch, f, separators=(",", ":"), sort_keys=True)
+    return notes
 
 
 # Spin-offs inside the 12M window for current constituents. ratio = child shares per parent share,
@@ -328,6 +462,8 @@ def main():
             if i % 100 == 0:
                 print(f"prices {i}/{len(futs)}", file=sys.stderr, flush=True)
 
+    arch_notes = merge_archive(series, dt.datetime.now(NY).date())
+    print("archive:", {k: (len(v) if not isinstance(v, dict) else v) for k, v in arch_notes.items()}, file=sys.stderr, flush=True)
     with open(os.path.join(a.workdir, "series.json"), "w") as f:
         json.dump({t: {k.isoformat(): v for k, v in s.items()} for t, s in series.items()}, f)
     spin_applied = apply_spinoffs(series)

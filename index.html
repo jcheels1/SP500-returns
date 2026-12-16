@@ -102,7 +102,9 @@
         <span><span class="lbl">Show</span><span class="seg multi" id="seg-series">
           <button data-v="20" class="on">20-day</button><button data-v="50" class="on">50-day</button><button data-v="100">100-day</button><button data-v="200" class="on">200-day</button></span></span>
         <span><span class="lbl">Range</span><span class="seg" id="seg-range">
-          <button data-v="6">6M</button><button data-v="12">1Y</button><button data-v="24">2Y</button><button data-v="0" class="on">All</button></span></span>
+          <button data-v="6">6M</button><button data-v="12">1Y</button><button data-v="24">2Y</button><button data-v="60">5Y</button><button data-v="120">10Y</button><button data-v="0" class="on">All</button></span></span>
+        <span><span class="lbl">SPY scale</span><span class="seg" id="seg-scale">
+          <button data-v="linear" class="on">Linear</button><button data-v="log">Log</button></span></span>
         <span><span class="lbl">Reference lines</span><input type="number" id="ref-hi" value="80" min="0" max="100" aria-label="Upper reference line"> <input type="number" id="ref-lo" value="30" min="0" max="100" aria-label="Lower reference line"></span>
       </div>
       <div id="chart"></div>
@@ -143,7 +145,7 @@
 (function(){
   const S = {tab:'returns', group:'industry', agg:'cap', mashow:'dist', view:'tree', depth:1,
              sort:{returns:{k:'r6m',dir:1}, ma:{k:'m20',dir:1}}, q:'', open:new Set(), closed:new Set(), sel:null,
-             series:new Set(['20','50','200']), range:0, refHi:80, refLo:30};
+             series:new Set(['20','50','200']), range:0, scale:'linear', refHi:80, refLo:30};
   let D = null, B = null, plotlyLoading = null;
   const MAS = ['20','50','100','200'];
   const $ = (id)=>document.getElementById(id);
@@ -317,8 +319,8 @@
       ${D.overrides&&Object.keys(D.overrides).length?`<p><b>Manual reclassifications</b>: ${Object.entries(D.overrides).map(([t,s])=>esc(t)+' → '+esc(s)).join(', ')}.</p>`:''}
       <p><b>Returns</b>: ${esc(D.sources.prices)}. Price return = last close ÷ close on or before the base date − 1. Base dates are the last session on or before the same calendar day 6 and 12 months earlier.</p>
       <p><b>Group returns</b>: Cap-wtd is a buy-and-hold return using start-of-period weights implied by current weights and each name's return. Equal-wtd is the simple average. Median is the middle name. Names without history for a period are left out of that period's group figures. % Down is the share of names with a negative return.</p>
-      <p><b>Moving averages</b>: simple averages of daily closes over the last 20, 50, 100 and 200 sessions. A name counts as above when its close is above its average. Names with fewer sessions than the window (recent listings) are left out of that average's count. The breadth chart counts, for each day since 9/30/22, the share of current constituents above each average.</p>
-      <p><b>Survivorship</b>: only current constituents are used, in both tabs. Names that left the index (often weak performers) are not counted, so past returns and past breadth readings run somewhat higher than an index-membership-as-of-each-date calculation, such as StockCharts' $SPXA50R. Recent readings are close to those figures.</p>
+      <p><b>Moving averages</b>: simple averages of daily closes over the last 20, 50, 100 and 200 sessions. A name counts as above when its close is above its average. Names with fewer sessions than the window (recent listings) are left out of that average's count. The breadth chart counts, for each day since 12/31/14, the share of current constituents above each average. Prices since 12/2016 are Nasdaq.com closes; earlier closes are Yahoo Finance (split-adjusted), stored in the repo's history archive. The two sources match exactly where they overlap.</p>
+      <p><b>Survivorship</b>: only current constituents are used, in both tabs. Names that left the index (often weak performers) are not counted, so past returns and past breadth readings run higher than an index-membership-as-of-each-date calculation, such as StockCharts' $SPXA50R. The gap grows the further back you go; recent readings are close to those figures.</p>
       ${spins.length?`<p><b>Spin-off adjustments</b> (parent prices before the ex-date scaled so the distribution does not show as a loss):</p><ul>${spins.map(s=>`<li>${esc(s.parent)} → ${esc(s.child)}, ex ${fmtD(s.ex)}: ${esc(s.note)} (factor ${s.factor})</li>`).join('')}</ul>`:''}
       ${noHist.length?`<p><b>Not enough history for 6M or 12M</b> (listed after a base date): ${noHist.map(r=>esc(r.ticker)).join(', ')}</p>`:''}
       ${Object.keys(big).length?`<p><b>Single-day moves over 30% down or 90% up in the last 13 months</b> (checked as real moves, not data errors): ${Object.entries(big).map(([t,v])=>esc(t)+' '+esc(v.join('; '))).join(' · ')}</p>`:''}
@@ -334,7 +336,8 @@
       const sg=(x)=>x==null?'—':(x>0?'+':'')+x.toFixed(0)+' pts';
       return `<div class="tile"><span class="k">Above ${m}-day</span> &nbsp;<b>${v==null?'—':v.toFixed(0)+'%'}</b> &nbsp;<span class="k">1W</span> <span class="${d1>0?'pos':d1<0?'neg':'mut'}">${sg(d1)}</span> &nbsp;<span class="k">1M</span> <span class="${d2>0?'pos':d2<0?'neg':'mut'}">${sg(d2)}</span></div>`;
     }).join('') + `<div class="tile"><span class="k">As of</span> ${fmtD(B.dates[n])} close</div>`;
-    $('chart-note').textContent = `Daily since ${fmtD(B.dates[0])}. Top: SPY daily candles with 50- and 200-day averages. Bottom: share of current S&P 500 constituents closing above each moving average. Click legend items to hide or show a line; drag across the chart to zoom, double-click to reset.`;
+    const e0=B.eligible['200'][0], eN=B.eligible['200'][n];
+    $('chart-note').textContent = `Daily since ${fmtD(B.dates[0])}. Top: SPY daily candles with 50- and 200-day averages. Bottom: share of current S&P 500 constituents closing above each moving average; hover shows how many names each reading counts. Today's members that were not yet listed are left out of earlier dates: on ${fmtD(B.dates[0])}, ${e0} of today's ${D?D.count:eN} names had 200 days of history, so older readings cover fewer names and, because companies that later left the index are not counted, lean toward stronger stocks. Click legend items to hide or show a line; drag across the chart to zoom, double-click to reset.`;
   }
 
   // ---------- breadth chart ----------
@@ -366,15 +369,17 @@
         {type:'scatter', mode:'lines', x:X, y:sl(sp.sma50), name:'SPY 50-day', line:{color:'#facc15',width:1.5}, xaxis:'x', yaxis:'y', hovertemplate:'%{y:.2f}'},
         {type:'scatter', mode:'lines', x:X, y:sl(sp.sma200), name:'SPY 200-day', line:{color:'#60a5fa',width:1.5}, xaxis:'x', yaxis:'y', hovertemplate:'%{y:.2f}'},
       ];
-      MAS.forEach(m=> traces.push({type:'scatter', mode:'lines', x:X, y:sl(B.pct[m]), name:`% above ${m}-day`, visible: S.series.has(m)?true:'legendonly',
-        line:{color:SERIES_COLOR[m], width: m==='20'?1.6:1.4}, xaxis:'x', yaxis:'y2', hovertemplate:'%{y:.0f}%'}));
+      MAS.forEach(m=> traces.push({type:'scatter', mode:'lines', x:X, y:sl(B.pct[m]), customdata:sl(B.eligible[m]), name:`% above ${m}-day`, visible: S.series.has(m)?true:'legendonly',
+        line:{color:SERIES_COLOR[m], width: m==='20'?1.6:1.4}, xaxis:'x', yaxis:'y2', hovertemplate:'%{y:.0f}% of %{customdata} names'}));
       const refLine=(y,color)=>({type:'line', xref:'paper', x0:0, x1:1, yref:'y2', y0:y, y1:y, line:{color, width:2, dash:'solid'}, opacity:0.55});
       const layout={
         paper_bgcolor:'#000', plot_bgcolor:'#000', font:{family:'Inter, sans-serif', color:'#cfcfcf', size:12},
         margin:{l:56, r:56, t:10, b:36}, hovermode:'x unified', dragmode:'zoom',
         legend:{orientation:'h', x:0, y:1.04, bgcolor:'rgba(0,0,0,0)', font:{size:11}},
         xaxis:{type:'date', rangebreaks:[{bounds:['sat','mon']},{values:holidays(X)}], rangeslider:{visible:false}, gridcolor:'#1c1c1c', linecolor:'#333', showspikes:true, spikemode:'across', spikecolor:'#555', spikethickness:1, anchor:'y2'},
-        yaxis:{domain:[0.43,1], side:'right', gridcolor:'#1c1c1c', range:[lo-pad, hi+pad], title:{text:'SPY', font:{size:11}}, tickformat:',.0f'},
+        yaxis: S.scale==='log'
+          ? {domain:[0.43,1], side:'right', gridcolor:'#1c1c1c', type:'log', range:[Math.log10(lo*0.97), Math.log10(hi*1.03)], title:{text:'SPY (log)', font:{size:11}}, tickformat:',.0f'}
+          : {domain:[0.43,1], side:'right', gridcolor:'#1c1c1c', range:[lo-pad, hi+pad], title:{text:'SPY', font:{size:11}}, tickformat:',.0f'},
         yaxis2:{domain:[0,0.37], side:'right', range:[0,100], gridcolor:'#1c1c1c', ticksuffix:'%', dtick:20, title:{text:'% above', font:{size:11}}},
         shapes:[refLine(S.refHi,'#f87171'), refLine(S.refLo,'#4ade80')],
         annotations:[{xref:'paper', yref:'paper', x:0, y:0.395, xanchor:'left', yanchor:'bottom', showarrow:false, text:'S&P 500 constituents above moving average', font:{size:12, color:'#e8e8e8'}}],
@@ -448,11 +453,11 @@
       $(id).querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
       S[key]= num ? +b.dataset.v : b.dataset.v;
       if(key==='depth'){ S.open.clear(); S.closed.clear(); }
-      if(key==='range'){ drawChart(); return; }
+      if(key==='range'||key==='scale'){ drawChart(); return; }
       render();
     });
   }
-  seg('seg-group','group'); seg('seg-agg','agg'); seg('seg-view','view'); seg('seg-depth','depth',true); seg('seg-mashow','mashow'); seg('seg-range','range',true);
+  seg('seg-group','group'); seg('seg-agg','agg'); seg('seg-view','view'); seg('seg-depth','depth',true); seg('seg-mashow','mashow'); seg('seg-range','range',true); seg('seg-scale','scale');
   $('seg-series').addEventListener('click',e=>{
     const b=e.target.closest('button'); if(!b) return; const v=b.dataset.v;
     S.series.has(v)?S.series.delete(v):S.series.add(v); syncSeriesButtons(); drawChart();
