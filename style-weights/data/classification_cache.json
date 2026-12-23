@@ -1980,6 +1980,13 @@
   "sector": "Industrials",
   "sub": "Aerospace & Defense"
  },
+ "LNG": {
+  "group": "Energy",
+  "industry": "Oil, Gas & Consumable Fuels",
+  "name": "Cheniere Energy",
+  "sector": "Energy",
+  "sub": "Oil & Gas Storage & Transportation"
+ },
  "LNT": {
   "group": "Utilities",
   "industry": null,
@@ -2749,6 +2756,13 @@
   "name": "ResMed",
   "sector": "Health Care",
   "sub": "Health Care Equipment"
+ },
+ "ROIV": {
+  "group": "Pharmaceuticals, Biotechnology & Life Sciences",
+  "industry": null,
+  "name": "Roivant Sciences",
+  "sector": "Health Care",
+  "sub": "Biotechnology"
  },
  "ROK": {
   "group": "Capital Goods",
